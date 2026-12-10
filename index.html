@@ -4,521 +4,1310 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Présentation du projet Impulsion nationale, de son identité, de ses idées et de son organisation.">
-<title>Impulsion nationale — Site officiel</title>
+
+<title>Impulsion Nationale | Accueil</title>
+<meta name="description" content="Découvrez Impulsion Nationale, son identité, ses valeurs et ses orientations.">
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
 :root {
-  --navy: #09172d;
-  --navy2: #102644;
-  --gold: #c9a45c;
-  --white: #f7f8fa;
-  --muted: #aab5c5;
-  --line: rgba(255,255,255,.13);
+    --navy: #07162d;
+    --navy-light: #102747;
+    --gold: #c9a45c;
+    --gold-light: #e4c987;
+    --white: #ffffff;
+    --cream: #f5f4f0;
+    --text: #17243a;
+    --muted: #9aa8bb;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--navy);
-  color: var(--white);
-  line-height: 1.6;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; }
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+/* NAVIGATION */
 
 header {
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 20;
-  background: rgba(9,23,45,.88);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--line);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(7,22,45,0.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(201,164,92,0.2);
 }
-.nav {
-  max-width: 1200px;
-  margin: auto;
-  padding: 17px 5%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
+
+.navbar {
+    max-width: 1350px;
+    height: 82px;
+    margin: auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
+
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
 }
-.brand-mark {
-  width: 39px;
-  height: 39px;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: var(--gold);
-  font-size: 17px;
+
+.brand img {
+    width: 49px;
+    height: 49px;
+    object-fit: contain;
+    border-radius: 50%;
 }
-nav { display: flex; gap: 25px; align-items: center; }
-nav a {
-  font-size: 12px;
-  color: #d3dae4;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  transition: color .25s;
+
+.brand-name {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    line-height: 1.35;
 }
-nav a:hover { color: var(--gold); }
-.menu-button {
-  display: none;
-  border: 1px solid var(--line);
-  background: transparent;
-  color: white;
-  padding: 8px 12px;
-  cursor: pointer;
+
+.brand-name span {
+    display: block;
+    color: var(--gold);
 }
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #d3dbe7;
+    transition: .3s;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -9px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold-light);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    border: 1px solid rgba(255,255,255,.2);
+    background: transparent;
+    color: white;
+    padding: 10px 13px;
+    cursor: pointer;
+}
+
+/* ACCUEIL */
 
 .hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-  padding: 140px 8% 90px;
-  background:
-    radial-gradient(ellipse at 80% 45%, rgba(201,164,92,.14), transparent 40%),
-    linear-gradient(120deg, #09172d, #102644);
+    min-height: 100vh;
+    padding: 135px 7% 85px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 75% 48%, rgba(201,164,92,.14), transparent 33%),
+        linear-gradient(125deg, #07162d, #102747);
 }
+
 .hero::before {
-  content: "";
-  position: absolute;
-  width: 570px;
-  height: 570px;
-  border: 1px solid rgba(201,164,92,.15);
-  border-radius: 50%;
-  right: -100px;
-  top: 17%;
-  box-shadow: 0 0 0 55px rgba(201,164,92,.025),
-              0 0 0 110px rgba(201,164,92,.02);
+    content: "";
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    border: 1px solid rgba(201,164,92,.15);
+    border-radius: 50%;
+    right: -160px;
+    top: 15%;
+    box-shadow:
+        0 0 0 55px rgba(201,164,92,.025),
+        0 0 0 110px rgba(201,164,92,.018);
 }
-.hero-content { max-width: 760px; position: relative; z-index: 2; }
+
+.hero-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 55px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    animation: slideUp 1s ease both;
+}
+
 .eyebrow {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 4px;
-  font-size: 11px;
-  font-weight: bold;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 800;
 }
-h1 {
-  font-size: clamp(48px, 8vw, 94px);
-  line-height: .98;
-  letter-spacing: -4px;
-  margin: 25px 0;
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 6vw, 82px);
+    line-height: 1.02;
+    margin: 25px 0;
+    letter-spacing: -2px;
 }
-h1 span { color: var(--gold); }
-.hero p {
-  color: #c2ccda;
-  font-size: 18px;
-  max-width: 570px;
+
+.hero h1 span {
+    color: var(--gold-light);
 }
-.hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; margin-top: 35px; }
+
+.hero-description {
+    color: #bdc9d8;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 560px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
 .btn {
-  padding: 14px 22px;
-  border: 1px solid var(--gold);
-  background: var(--gold);
-  color: var(--navy);
-  font-weight: bold;
-  font-size: 12px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  transition: .25s;
-  display: inline-block;
-}
-.btn:hover { transform: translateY(-4px); background: #e0c58f; }
-.btn-outline { background: transparent; color: white; border-color: var(--line); }
-.btn-outline:hover { background: white; color: var(--navy); }
-
-.hero-note {
-  position: absolute;
-  bottom: 35px;
-  right: 8%;
-  color: #8c9aad;
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 24px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold);
+    transition: .3s;
 }
 
-section { padding: 105px 8%; }
-.container { max-width: 1150px; margin: auto; }
-.section-tag {
-  color: var(--gold);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  margin-bottom: 14px;
+.btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-4px);
 }
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border-color: rgba(255,255,255,.3);
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.hero-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 1.5s ease both;
+}
+
+.hero-logo img {
+    width: min(100%, 430px);
+    height: auto;
+    border-radius: 50%;
+    filter: drop-shadow(0 20px 45px rgba(0,0,0,.35));
+    animation: float 6s ease-in-out infinite;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 7%;
+    color: #8e9db1;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* BANDEAU */
+
+.motto {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 19px 5%;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+/* SECTIONS */
+
+section.content-section {
+    padding: 105px 7%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-label {
+    color: var(--gold);
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
 .section-title {
-  font-size: clamp(32px, 5vw, 53px);
-  line-height: 1.1;
-  letter-spacing: -1.5px;
-  max-width: 720px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.15;
+    max-width: 750px;
 }
-.section-intro { color: var(--muted); max-width: 650px; margin-top: 18px; }
 
-.identity { background: #f4f5f7; color: var(--navy); }
-.identity .section-intro { color: #59677a; }
+.section-intro {
+    color: #aab7c8;
+    max-width: 690px;
+    line-height: 1.9;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* DEMARCHE */
+
+.approach {
+    background: var(--cream);
+    color: var(--text);
+}
+
+.approach .section-intro {
+    color: #647084;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.approach-card {
+    background: white;
+    padding: 38px;
+    border: 1px solid #e4e6e9;
+    border-top: 3px solid var(--gold);
+    transition: .35s;
+}
+
+.approach-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(7,22,45,.08);
+}
+
+.approach-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.approach-card p {
+    color: #69768a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* VALEURS */
+
 .values {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-  margin-top: 55px;
+    background: #0c203b;
 }
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 55px;
+}
+
 .value-card {
-  padding: 35px 28px;
-  border: 1px solid #dce1e8;
-  background: white;
-  min-height: 190px;
-  transition: .3s;
+    padding: 38px 30px;
+    border: 1px solid rgba(255,255,255,.13);
+    background: rgba(255,255,255,.035);
+    transition: .35s;
 }
-.value-card:hover { transform: translateY(-7px); border-color: var(--gold); }
-.value-number { color: var(--gold); font-size: 12px; letter-spacing: 2px; }
-.value-card h3 { font-size: 25px; margin: 18px 0 8px; }
-.value-card p { color: #657185; font-size: 14px; }
 
-.ideas { background: #0d1e36; }
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-  margin-top: 45px;
+.value-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    background: rgba(201,164,92,.07);
 }
-.card {
-  padding: 28px;
-  background: rgba(255,255,255,.035);
-  border: 1px solid var(--line);
-  min-height: 210px;
-  transition: .3s;
-}
-.card:hover { background: rgba(255,255,255,.075); transform: translateY(-5px); }
-.card .icon { color: var(--gold); font-size: 25px; }
-.card h3 { margin: 17px 0 8px; font-size: 19px; }
-.card p { color: var(--muted); font-size: 13px; }
-.card small { display: block; color: var(--gold); margin-top: 17px; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
 
-.organization { background: #f4f5f7; color: var(--navy); }
-.organization .section-intro { color: #59677a; }
-.diagram {
-  margin: 55px auto 0;
-  max-width: 850px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
+.value-number {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
 }
-.diagram-box {
-  border: 1px solid #d3dbe5;
-  background: white;
-  padding: 19px 25px;
-  text-align: center;
-  width: min(100%, 370px);
-  box-shadow: 0 8px 25px rgba(9,23,45,.04);
-}
-.diagram-box strong { display: block; font-size: 15px; }
-.diagram-box span { color: #718096; font-size: 12px; }
-.diagram-box.main { background: var(--navy); color: white; border-color: var(--gold); }
-.diagram-box.main span { color: #bdc7d5; }
-.diagram-line { height: 25px; width: 1px; background: var(--gold); }
-.diagram-branches {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-  position: relative;
-}
-.diagram-branches .diagram-box { width: 100%; }
-.diagram-caption { color: #7a8798; font-size: 11px; margin-top: 22px; text-align: center; }
 
-.priorities { background: #102644; }
-.priority-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
-  align-items: center;
-  margin-top: 50px;
+.value-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 25px 0 12px;
 }
-.priority-list { display: grid; gap: 22px; }
-.priority {
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 17px;
-}
-.priority-head { display: flex; justify-content: space-between; gap: 15px; }
-.priority-head strong { font-size: 14px; }
-.priority-head span { color: var(--gold); font-size: 11px; }
-.priority-bar { height: 3px; background: rgba(255,255,255,.12); margin-top: 12px; }
-.priority-bar i { display: block; width: 100%; height: 100%; background: var(--gold); }
-.priority-visual {
-  border: 1px solid var(--line);
-  padding: 30px;
-  min-height: 290px;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background: radial-gradient(circle, rgba(201,164,92,.10), transparent 65%);
-}
-.orbit {
-  width: 190px;
-  height: 190px;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  position: relative;
-}
-.orbit::before, .orbit::after {
-  content: "";
-  position: absolute;
-  border: 1px solid rgba(201,164,92,.35);
-  border-radius: 50%;
-  inset: 18px;
-}
-.orbit::after { inset: -18px; }
-.orbit strong { font-size: 30px; letter-spacing: 3px; }
-.orbit span { position: absolute; bottom: -42px; color: var(--gold); font-size: 10px; letter-spacing: 2px; white-space: nowrap; }
 
-.news { background: #f4f5f7; color: var(--navy); }
-.news .section-intro { color: #59677a; }
-.news-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; margin-top: 45px; }
-.news-card { background: white; padding: 25px; min-height: 190px; border: 1px solid #e0e4ea; }
-.news-card.featured { background: var(--navy); color: white; }
-.news-card small { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 10px; }
-.news-card h3 { margin: 20px 0 10px; font-size: 20px; }
-.news-card p { color: #748093; font-size: 13px; }
-.news-card.featured p { color: #b7c1d0; }
+.value-card p {
+    color: #aab7c8;
+    line-height: 1.8;
+    font-size: 14px;
+}
 
-.contact { background: #09172d; }
+/* IDEES */
+
+.ideas {
+    background: var(--cream);
+    color: var(--text);
+}
+
+.ideas .section-intro {
+    color: #647084;
+}
+
+.ideas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 50px;
+}
+
+.idea-card {
+    background: white;
+    padding: 30px;
+    min-height: 220px;
+    border: 1px solid #e2e5e9;
+    transition: .3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.idea-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--gold);
+    transition: .4s;
+}
+
+.idea-card:hover::before {
+    width: 100%;
+}
+
+.idea-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(7,22,45,.07);
+}
+
+.idea-icon {
+    color: var(--gold);
+    font-size: 26px;
+}
+
+.idea-card h3 {
+    font-size: 19px;
+    margin: 18px 0 10px;
+}
+
+.idea-card p {
+    color: #6d798b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ORGANISATION */
+
+.organization {
+    background: var(--navy-light);
+}
+
+.organization-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    margin-top: 45px;
+}
+
+.organization-copy p {
+    color: #b1bdcc;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.organization-box {
+    border: 1px solid rgba(201,164,92,.4);
+    padding: 38px;
+    background: rgba(255,255,255,.035);
+    text-align: center;
+}
+
+.organization-box img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.organization-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.organization-box p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* PUBLICATIONS */
+
+.publications {
+    background: var(--cream);
+    color: var(--text);
+}
+
+.publications .section-intro {
+    color: #647084;
+}
+
+.publication-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.publication {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e3e6eb;
+    transition: .3s;
+}
+
+.publication:hover {
+    transform: translateY(-6px);
+}
+
+.publication small {
+    color: #a17b36;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+.publication h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.publication p {
+    color: #6d798b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--navy);
+}
+
 .contact-panel {
-  margin-top: 40px;
-  padding: 40px;
-  border: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
+    margin-top: 40px;
+    border: 1px solid rgba(201,164,92,.35);
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(110deg, rgba(255,255,255,.035), transparent);
 }
-.contact-panel p { color: var(--muted); max-width: 500px; margin-top: 10px; }
+
+.contact-panel h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+.contact-panel p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
 
 footer {
-  padding: 25px 8%;
-  border-top: 1px solid var(--line);
-  color: #8290a3;
-  font-size: 11px;
+    background: #040e1e;
+    padding: 45px 7% 25px;
+    border-top: 1px solid rgba(201,164,92,.25);
 }
-.footer-inner { max-width: 1150px; margin: auto; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-
-@media (max-width: 850px) {
-  nav {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    right: 0;
-    padding: 25px;
-    background: var(--navy);
-    flex-direction: column;
-    align-items: flex-start;
-    border-bottom: 1px solid var(--line);
-  }
-  nav.open { display: flex; }
-  .menu-button { display: block; }
-  .values, .cards { grid-template-columns: repeat(2,1fr); }
-  .priority-layout { grid-template-columns: 1fr; }
-  .news-grid { grid-template-columns: 1fr 1fr; }
+.footer-main {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
 }
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.footer-brand strong {
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.footer-brand span {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    color: #738197;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero-container {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 800px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid rgba(201,164,92,.3);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        padding-top: 140px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-logo img {
+        width: min(70%, 300px);
+    }
+
+    .hero-bottom {
+        display: none;
+    }
+
+    .values-grid,
+    .ideas-grid,
+    .publication-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .organization-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 560px) {
-  section { padding: 75px 6%; }
-  .hero { padding-left: 6%; padding-right: 6%; }
-  h1 { letter-spacing: -2px; }
-  .values, .cards, .diagram-branches, .news-grid { grid-template-columns: 1fr; }
-  .contact-panel { padding: 25px; align-items: flex-start; flex-direction: column; }
-  .hero-note { display: none; }
+    .navbar {
+        height: 72px;
+    }
+
+    .brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-name {
+        font-size: 11px;
+    }
+
+    .nav-links {
+        top: 72px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 140px 6% 75px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    section.content-section {
+        padding: 75px 6%;
+    }
+
+    .approach-grid,
+    .values-grid,
+    .ideas-grid,
+    .publication-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-panel {
+        padding: 28px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .motto {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
 }
 </style>
 </head>
 
 <body>
+
+<!-- NAVIGATION -->
 <header>
-  <div class="nav">
-    <a class="brand" href="#accueil">
-      <span class="brand-mark">IN</span>
-      <span>IMPULSION<br>NATIONALE</span>
-    </a>
-    <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">MENU ☰</button>
-    <nav id="navigation">
-      <a href="#identite">Identité</a>
-      <a href="#idees">Idées</a>
-      <a href="#organisation">Organisation</a>
-      <a href="#priorites">Priorités</a>
-      <a href="#actualites">Actualités</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+    <div class="navbar">
+
+        <a href="#accueil" class="brand">
+            <img src="logo-impulsion-nationale.png" alt="Logo Impulsion Nationale">
+            <div class="brand-name">
+                IMPULSION
+                <span>NATIONALE</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+            ☰ MENU
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#accueil" class="active">Accueil</a>
+            <a href="#demarche">Notre démarche</a>
+            <a href="#valeurs">Nos valeurs</a>
+            <a href="#idees">Nos idées</a>
+            <a href="#organisation">Organisation</a>
+            <a href="#publications">Publications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
 </header>
 
 <main>
+
+<!-- PAGE D'OUVERTURE -->
 <section class="hero" id="accueil">
-  <div class="hero-content reveal">
-    <div class="eyebrow">Présentation du projet</div>
-    <h1>IMPULSION<br><span>NATIONALE.</span></h1>
-    <p>Un espace de présentation de notre identité, de nos principes, de nos idées et de notre organisation.</p>
-    <div class="hero-buttons">
-      <a class="btn" href="#identite">Découvrir le projet</a>
-      <a class="btn btn-outline" href="#idees">Explorer les idées</a>
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                Présentation du projet
+            </div>
+
+            <h1>
+                IMPULSION<br>
+                <span>NATIONALE.</span>
+            </h1>
+
+            <p class="hero-description">
+                Un projet politique en construction, consacré à la
+                présentation de son identité, de ses principes,
+                de ses orientations et de ses propositions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#demarche" class="btn">
+                    Découvrir le projet
+                </a>
+
+                <a href="#idees" class="btn btn-outline">
+                    Explorer les idées
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-logo">
+            <img src="logo-impulsion-nationale.png"
+                 alt="Emblème d'Impulsion Nationale">
+        </div>
+
     </div>
-  </div>
-  <div class="hero-note">Liberté · Autorité · Souveraineté</div>
+
+    <div class="hero-bottom">
+        Liberté · Autorité · Souveraineté
+    </div>
+
 </section>
 
-<section class="identity" id="identite">
-  <div class="container reveal">
-    <div class="section-tag">01 — Notre identité</div>
-    <h2 class="section-title">Trois valeurs au cœur du projet.</h2>
-    <p class="section-intro">Cette rubrique présente les principes revendiqués par le projet et les explications qui leur sont associées.</p>
-    <div class="values">
-      <article class="value-card">
-        <div class="value-number">01 / PRINCIPE</div>
-        <h3>Liberté</h3>
-        <p>Présentation de la conception de la liberté individuelle et collective défendue par le projet.</p>
-      </article>
-      <article class="value-card">
-        <div class="value-number">02 / PRINCIPE</div>
-        <h3>Autorité</h3>
-        <p>Présentation de la conception de l'État, des institutions et de l'autorité publique.</p>
-      </article>
-      <article class="value-card">
-        <div class="value-number">03 / PRINCIPE</div>
-        <h3>Souveraineté</h3>
-        <p>Présentation de la conception de la souveraineté nationale et des coopérations internationales.</p>
-      </article>
+<div class="motto">
+    LIBERTÉ &nbsp; • &nbsp; AUTORITÉ &nbsp; • &nbsp; SOUVERAINETÉ
+</div>
+
+<!-- DEMARCHE -->
+<section class="content-section approach" id="demarche">
+
+    <div class="container reveal">
+
+        <div class="section-label">01 — Notre démarche</div>
+
+        <h2 class="section-title">
+            Présenter une vision et ouvrir le débat.
+        </h2>
+
+        <p class="section-intro">
+            Cette plateforme a vocation à présenter progressivement
+            l'identité d'Impulsion Nationale, ses orientations et
+            les réflexions qui structurent le projet.
+        </p>
+
+        <div class="approach-grid">
+
+            <article class="approach-card">
+                <h3>Une identité politique</h3>
+                <p>
+                    Découvrir les principes, les références et les
+                    valeurs qui définissent l'identité du projet.
+                </p>
+            </article>
+
+            <article class="approach-card">
+                <h3>Des propositions à construire</h3>
+                <p>
+                    Présenter les réflexions et propositions dans
+                    les différents domaines de l'action publique.
+                </p>
+            </article>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
 
-<section class="ideas" id="idees">
-  <div class="container reveal">
-    <div class="section-tag">02 — Nos idées</div>
-    <h2 class="section-title">Les grands domaines de réflexion.</h2>
-    <p class="section-intro">Chaque rubrique pourra accueillir les propositions détaillées, leurs objectifs, leurs modalités et leurs éventuelles limites.</p>
-    <div class="cards">
-      <article class="card"><div class="icon">◇</div><h3>Institutions</h3><p>Organisation des pouvoirs publics, fonctionnement démocratique et réformes institutionnelles.</p><small>Consulter la rubrique →</small></article>
-      <article class="card"><div class="icon">◈</div><h3>Économie</h3><p>Fiscalité, entreprises, emploi, pouvoir d'achat et finances publiques.</p><small>Consulter la rubrique →</small></article>
-      <article class="card"><div class="icon">▤</div><h3>Éducation</h3><p>École, enseignement, transmission des connaissances et formation.</p><small>Consulter la rubrique →</small></article>
-      <article class="card"><div class="icon">◎</div><h3>Sécurité et justice</h3><p>Politiques publiques, sécurité, justice et libertés fondamentales.</p><small>Consulter la rubrique →</small></article>
-      <article class="card"><div class="icon">⌘</div><h3>Environnement</h3><p>Transition énergétique, biodiversité et aménagement du territoire.</p><small>Consulter la rubrique →</small></article>
-      <article class="card"><div class="icon">✧</div><h3>Affaires étrangères</h3><p>Relations internationales, défense, Europe et coopération.</p><small>Consulter la rubrique →</small></article>
+<!-- VALEURS -->
+<section class="content-section values" id="valeurs">
+
+    <div class="container reveal">
+
+        <div class="section-label">02 — Nos valeurs</div>
+
+        <h2 class="section-title">
+            Trois principes fondamentaux.
+        </h2>
+
+        <p class="section-intro">
+            Les trois notions qui constituent le socle symbolique
+            et politique d'Impulsion Nationale.
+        </p>
+
+        <div class="values-grid">
+
+            <article class="value-card">
+                <div class="value-number">01 / PRINCIPE</div>
+                <h3>Liberté</h3>
+                <p>
+                    Réflexion sur les libertés individuelles,
+                    collectives et les responsabilités qui les accompagnent.
+                </p>
+            </article>
+
+            <article class="value-card">
+                <div class="value-number">02 / PRINCIPE</div>
+                <h3>Autorité</h3>
+                <p>
+                    Réflexion sur l'État, les institutions,
+                    l'ordre public et l'exercice de l'autorité.
+                </p>
+            </article>
+
+            <article class="value-card">
+                <div class="value-number">03 / PRINCIPE</div>
+                <h3>Souveraineté</h3>
+                <p>
+                    Réflexion sur l'indépendance nationale,
+                    les décisions publiques et les coopérations internationales.
+                </p>
+            </article>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
 
-<section class="organization" id="organisation">
-  <div class="container reveal">
-    <div class="section-tag">03 — Organisation</div>
-    <h2 class="section-title">Une organisation à présenter clairement.</h2>
-    <p class="section-intro">Ce schéma est une maquette indicative. Il devra être adapté à la structure réellement retenue et à ses règles de fonctionnement.</p>
-    <div class="diagram">
-      <div class="diagram-box main"><strong>IMPULSION NATIONALE</strong><span>Structure générale du projet</span></div>
-      <div class="diagram-line"></div>
-      <div class="diagram-branches">
-        <div class="diagram-box"><strong>Coordination</strong><span>Rôle à définir</span></div>
-        <div class="diagram-box"><strong>Groupes de travail</strong><span>Thèmes et missions à définir</span></div>
-        <div class="diagram-box"><strong>Réseau territorial</strong><span>Organisation à définir</span></div>
-      </div>
+<!-- IDEES -->
+<section class="content-section ideas" id="idees">
+
+    <div class="container reveal">
+
+        <div class="section-label">03 — Nos idées</div>
+
+        <h2 class="section-title">
+            Les grands domaines de réflexion.
+        </h2>
+
+        <p class="section-intro">
+            Retrouvez les principales thématiques qui seront
+            progressivement développées sur cette plateforme.
+        </p>
+
+        <div class="ideas-grid">
+
+            <article class="idea-card">
+                <div class="idea-icon">◇</div>
+                <h3>Institutions</h3>
+                <p>
+                    Organisation des pouvoirs publics,
+                    démocratie et fonctionnement institutionnel.
+                </p>
+            </article>
+
+            <article class="idea-card">
+                <div class="idea-icon">◈</div>
+                <h3>Économie</h3>
+                <p>
+                    Entreprises, fiscalité, emploi,
+                    finances publiques et pouvoir d'achat.
+                </p>
+            </article>
+
+            <article class="idea-card">
+                <div class="idea-icon">▤</div>
+                <h3>Éducation</h3>
+                <p>
+                    École, transmission des connaissances,
+                    formation et enseignement.
+                </p>
+            </article>
+
+            <article class="idea-card">
+                <div class="idea-icon">◎</div>
+                <h3>Sécurité et justice</h3>
+                <p>
+                    Justice, sécurité publique,
+                    institutions et libertés fondamentales.
+                </p>
+            </article>
+
+            <article class="idea-card">
+                <div class="idea-icon">⌘</div>
+                <h3>Environnement</h3>
+                <p>
+                    Transition énergétique, biodiversité
+                    et aménagement du territoire.
+                </p>
+            </article>
+
+            <article class="idea-card">
+                <div class="idea-icon">✧</div>
+                <h3>Affaires étrangères</h3>
+                <p>
+                    Relations internationales, défense,
+                    Europe et coopération entre États.
+                </p>
+            </article>
+
+        </div>
+
     </div>
-    <p class="diagram-caption">Schéma de présentation provisoire — ne constitue pas un organigramme officiel.</p>
-  </div>
+
 </section>
 
-<section class="priorities" id="priorites">
-  <div class="container reveal">
-    <div class="section-tag">04 — Nos priorités</div>
-    <h2 class="section-title">Des thèmes, des objectifs, des propositions.</h2>
-    <p class="section-intro">Une présentation synthétique des domaines qui seront développés dans les documents du projet.</p>
-    <div class="priority-layout">
-      <div class="priority-list">
-        <div class="priority"><div class="priority-head"><strong>Institutions et démocratie</strong><span>THÈME 01</span></div><div class="priority-bar"><i></i></div></div>
-        <div class="priority"><div class="priority-head"><strong>Économie et emploi</strong><span>THÈME 02</span></div><div class="priority-bar"><i></i></div></div>
-        <div class="priority"><div class="priority-head"><strong>Éducation et formation</strong><span>THÈME 03</span></div><div class="priority-bar"><i></i></div></div>
-        <div class="priority"><div class="priority-head"><strong>Politique étrangère</strong><span>THÈME 04</span></div><div class="priority-bar"><i></i></div></div>
-      </div>
-      <div class="priority-visual">
-        <div class="orbit"><strong>IN</strong><span>PROJET EN CONSTRUCTION</span></div>
-      </div>
+<!-- ORGANISATION -->
+<section class="content-section organization" id="organisation">
+
+    <div class="container reveal">
+
+        <div class="section-label">04 — Organisation</div>
+
+        <h2 class="section-title">
+            Une structure à présenter.
+        </h2>
+
+        <div class="organization-grid">
+
+            <div class="organization-copy">
+                <p>
+                    Cette rubrique présentera progressivement
+                    l'organisation du projet, son fonctionnement,
+                    ses responsabilités et ses éventuelles instances.
+                </p>
+            </div>
+
+            <div class="organization-box">
+                <img src="logo-impulsion-nationale.png"
+                     alt="Emblème Impulsion Nationale">
+
+                <h3>Impulsion Nationale</h3>
+
+                <p>
+                    Organisation et fonctionnement :
+                    informations à compléter.
+                </p>
+            </div>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
 
-<section class="news" id="actualites">
-  <div class="container reveal">
-    <div class="section-tag">05 — Actualités et publications</div>
-    <h2 class="section-title">Suivre l'évolution du projet.</h2>
-    <p class="section-intro">Un espace destiné aux annonces, aux publications et aux documents de présentation.</p>
-    <div class="news-grid">
-      <article class="news-card featured"><small>Publication</small><h3>Présentation du projet</h3><p>Cette rubrique accueillera les prochaines publications.</p></article>
-      <article class="news-card"><small>Documents</small><h3>Textes et propositions</h3><p>Les documents seront ajoutés ici après leur rédaction.</p></article>
-      <article class="news-card"><small>Informations</small><h3>À venir</h3><p>Les informations publiques seront publiées dans cette rubrique.</p></article>
+<!-- PUBLICATIONS -->
+<section class="content-section publications" id="publications">
+
+    <div class="container reveal">
+
+        <div class="section-label">05 — Publications</div>
+
+        <h2 class="section-title">
+            Actualités et documents.
+        </h2>
+
+        <p class="section-intro">
+            Un espace destiné aux communications,
+            aux textes de présentation et aux publications du projet.
+        </p>
+
+        <div class="publication-grid">
+
+            <article class="publication">
+                <small>Présentation</small>
+                <h3>Le projet</h3>
+                <p>
+                    Une présentation générale d'Impulsion Nationale
+                    sera publiée dans cette rubrique.
+                </p>
+            </article>
+
+            <article class="publication">
+                <small>Documents</small>
+                <h3>Textes et propositions</h3>
+                <p>
+                    Les documents de réflexion et les propositions
+                    seront progressivement ajoutés.
+                </p>
+            </article>
+
+            <article class="publication">
+                <small>Actualités</small>
+                <h3>Communications</h3>
+                <p>
+                    Retrouvez ici les futures informations
+                    et communications publiques du projet.
+                </p>
+            </article>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
 
-<section class="contact" id="contact">
-  <div class="container reveal">
-    <div class="section-tag">06 — Contact</div>
-    <h2 class="section-title">Une question sur le projet ?</h2>
-    <div class="contact-panel">
-      <div><h3>Contacter Impulsion nationale</h3><p>Les coordonnées de contact et les éventuels liens vers les réseaux sociaux seront ajoutés ici.</p></div>
-      <a class="btn btn-outline" href="mailto:contact@example.com">Contact à configurer</a>
+<!-- CONTACT -->
+<section class="content-section contact" id="contact">
+
+    <div class="container reveal">
+
+        <div class="section-label">06 — Contact</div>
+
+        <h2 class="section-title">
+            Entrer en contact.
+        </h2>
+
+        <div class="contact-panel">
+
+            <div>
+                <h3>Impulsion Nationale</h3>
+                <p>
+                    Les coordonnées et les liens officiels
+                    seront ajoutés prochainement.
+                </p>
+            </div>
+
+            <a href="#accueil" class="btn">
+                Retour à l'accueil
+            </a>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
+
 </main>
 
+<!-- PIED DE PAGE -->
 <footer>
-  <div class="footer-inner">
-    <span>© 2026 — Impulsion nationale</span>
-    <span>Site de présentation — Projet en construction</span>
-  </div>
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <img src="logo-impulsion-nationale.png"
+                 alt="Logo Impulsion Nationale">
+
+            <div>
+                <strong>IMPULSION NATIONALE</strong>
+                <span>Liberté · Autorité · Souveraineté</span>
+            </div>
+        </div>
+
+        <a href="#accueil" class="btn btn-outline">
+            Haut de page ↑
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 — Impulsion Nationale</span>
+        <span>Site de présentation — Projet en construction</span>
+    </div>
+
 </footer>
 
 <script>
-const menuButton = document.getElementById("menuButton");
-const navigation = document.getElementById("navigation");
 
-menuButton.addEventListener("click", () => {
-  navigation.classList.toggle("open");
+/* MENU MOBILE */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+
+    menuToggle.textContent =
+        navLinks.classList.contains("open") ? "✕ FERMER" : "☰ MENU";
 });
 
-navigation.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => navigation.classList.remove("open"));
+navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.textContent = "☰ MENU";
+    });
 });
 
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
+/* ANIMATIONS AU DEFILEMENT */
 
-document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+/* ONGLET ACTIF */
+
+const sections = document.querySelectorAll("main section[id]");
+const navItems = document.querySelectorAll(".nav-links a");
+
+const activeObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            navItems.forEach(link => {
+                link.classList.toggle(
+                    "active",
+                    link.getAttribute("href") === "#" + entry.target.id
+                );
+            });
+
+        }
+
+    });
+
+}, {
+    rootMargin: "-30% 0px -60% 0px"
+});
+
+sections.forEach(section => {
+    activeObserver.observe(section);
+});
+
 </script>
+
 </body>
 </html>
