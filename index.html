@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Impulsion Nationale | Accueil</title>
-<meta name="description" content="Découvrez Impulsion Nationale, son identité, ses valeurs et ses orientations.">
+<meta name="description" content="Découvrez Impulsion Nationale, son identité, ses valeurs, ses orientations et ses communications.">
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
@@ -235,6 +235,7 @@ header {
     text-transform: uppercase;
     border: 1px solid var(--gold);
     transition: .3s;
+    cursor: pointer;
 }
 
 .btn:hover {
@@ -257,7 +258,6 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    animation: fadeIn 1.5s ease both;
 }
 
 .hero-logo img {
@@ -522,36 +522,86 @@ section.content-section {
     margin-top: 10px;
 }
 
-/* PUBLICATIONS */
+/* COMMUNICATION */
 
-.publications {
+.communication {
     background: var(--cream);
     color: var(--text);
 }
 
-.publications .section-intro {
+.communication .section-intro {
     color: #647084;
 }
 
-.publication-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+/* PRESENTATION YOUTUBE */
+
+.youtube-feature {
     margin-top: 45px;
+    padding: 45px;
+    background:
+        radial-gradient(circle at 90% 20%, rgba(201,164,92,.14), transparent 35%),
+        linear-gradient(120deg, #07162d, #102747);
+    color: white;
+    border: 1px solid rgba(201,164,92,.35);
+    position: relative;
+    overflow: hidden;
 }
 
-.publication {
+.youtube-feature h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 36px);
+    margin: 18px 0 15px;
+}
+
+.youtube-feature p {
+    color: #b8c5d5;
+    line-height: 1.9;
+    max-width: 650px;
+    font-size: 14px;
+}
+
+.youtube-label {
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.youtube-buttons {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 27px;
+}
+
+.youtube-feature .btn-outline {
+    border-color: rgba(255,255,255,.4);
+}
+
+/* GRILLE COMMUNICATION */
+
+.communication-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.communication-card {
     background: white;
-    padding: 30px;
+    padding: 35px;
     border: 1px solid #e3e6eb;
+    border-top: 3px solid var(--gold);
     transition: .3s;
 }
 
-.publication:hover {
+.communication-card:hover {
     transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(7,22,45,.08);
 }
 
-.publication small {
+.communication-card small {
     color: #a17b36;
     font-weight: 800;
     letter-spacing: 2px;
@@ -559,15 +609,15 @@ section.content-section {
     font-size: 10px;
 }
 
-.publication h3 {
+.communication-card h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    margin: 20px 0 12px;
+    font-size: 25px;
+    margin: 18px 0 12px;
 }
 
-.publication p {
+.communication-card p {
     color: #6d798b;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.8;
 }
 
@@ -679,11 +729,6 @@ footer {
     }
 }
 
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
 @keyframes float {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-12px); }
@@ -753,8 +798,7 @@ footer {
     }
 
     .values-grid,
-    .ideas-grid,
-    .publication-grid {
+    .ideas-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -801,8 +845,17 @@ footer {
     .approach-grid,
     .values-grid,
     .ideas-grid,
-    .publication-grid {
+    .communication-grid {
         grid-template-columns: 1fr;
+    }
+
+    .youtube-feature {
+        padding: 28px;
+    }
+
+    .youtube-buttons {
+        flex-direction: column;
+        align-items: stretch;
     }
 
     .contact-panel {
@@ -834,18 +887,24 @@ footer {
 <body>
 
 <!-- NAVIGATION -->
+
 <header>
     <div class="navbar">
 
         <a href="#accueil" class="brand">
-            <img src="logo-impulsion-nationale.png" alt="Logo Impulsion Nationale">
+            <img src="logo-impulsion-nationale.png"
+                 alt="Logo Impulsion Nationale">
+
             <div class="brand-name">
                 IMPULSION
                 <span>NATIONALE</span>
             </div>
         </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false">
             ☰ MENU
         </button>
 
@@ -855,7 +914,7 @@ footer {
             <a href="#valeurs">Nos valeurs</a>
             <a href="#idees">Nos idées</a>
             <a href="#organisation">Organisation</a>
-            <a href="#publications">Publications</a>
+            <a href="#communication">Communication</a>
             <a href="#contact">Contact</a>
         </nav>
 
@@ -864,7 +923,8 @@ footer {
 
 <main>
 
-<!-- PAGE D'OUVERTURE -->
+<!-- ACCUEIL -->
+
 <section class="hero" id="accueil">
 
     <div class="hero-container">
@@ -887,6 +947,7 @@ footer {
             </p>
 
             <div class="hero-buttons">
+
                 <a href="#demarche" class="btn">
                     Découvrir le projet
                 </a>
@@ -894,6 +955,7 @@ footer {
                 <a href="#idees" class="btn btn-outline">
                     Explorer les idées
                 </a>
+
             </div>
 
         </div>
@@ -916,6 +978,7 @@ footer {
 </div>
 
 <!-- DEMARCHE -->
+
 <section class="content-section approach" id="demarche">
 
     <div class="container reveal">
@@ -957,6 +1020,7 @@ footer {
 </section>
 
 <!-- VALEURS -->
+
 <section class="content-section values" id="valeurs">
 
     <div class="container reveal">
@@ -1008,6 +1072,7 @@ footer {
 </section>
 
 <!-- IDEES -->
+
 <section class="content-section ideas" id="idees">
 
     <div class="container reveal">
@@ -1086,6 +1151,7 @@ footer {
 </section>
 
 <!-- ORGANISATION -->
+
 <section class="content-section organization" id="organisation">
 
     <div class="container reveal">
@@ -1107,6 +1173,7 @@ footer {
             </div>
 
             <div class="organization-box">
+
                 <img src="logo-impulsion-nationale.png"
                      alt="Emblème Impulsion Nationale">
 
@@ -1116,6 +1183,7 @@ footer {
                     Organisation et fonctionnement :
                     informations à compléter.
                 </p>
+
             </div>
 
         </div>
@@ -1124,49 +1192,119 @@ footer {
 
 </section>
 
-<!-- PUBLICATIONS -->
-<section class="content-section publications" id="publications">
+<!-- COMMUNICATION -->
+
+<section class="content-section communication" id="communication">
 
     <div class="container reveal">
 
-        <div class="section-label">05 — Publications</div>
+        <div class="section-label">05 — Communication</div>
 
         <h2 class="section-title">
-            Actualités et documents.
+            Suivre et découvrir Impulsion Nationale.
         </h2>
 
         <p class="section-intro">
-            Un espace destiné aux communications,
-            aux textes de présentation et aux publications du projet.
+            Retrouvez les différents supports de communication,
+            les actualités et les réalisations publiques
+            d'Impulsion Nationale.
         </p>
 
-        <div class="publication-grid">
+        <!-- CHAINE YOUTUBE -->
 
-            <article class="publication">
-                <small>Présentation</small>
-                <h3>Le projet</h3>
+        <div class="youtube-feature">
+
+            <div class="youtube-label">
+                NOTRE CHAÎNE YOUTUBE
+            </div>
+
+            <h3>
+                Impulsion Nationale sur YouTube
+            </h3>
+
+            <p>
+                Découvrez notre première vidéo de présentation
+                et suivez les prochaines réalisations audiovisuelles
+                du projet.
+            </p>
+
+            <div class="youtube-buttons">
+
+                <a href="https://www.youtube.com/watch?v=q_Rm4NlVQqM"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn">
+                    ▶ Découvrir notre première vidéo
+                </a>
+
+                <a href="https://www.youtube.com/@IMPULSIONNATIONALE"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    Visiter notre chaîne
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- AUTRES SUPPORTS -->
+
+        <div class="communication-grid">
+
+            <article class="communication-card">
+
+                <small>01 — Actualités</small>
+
+                <h3>Nos communications</h3>
+
                 <p>
-                    Une présentation générale d'Impulsion Nationale
-                    sera publiée dans cette rubrique.
+                    Retrouvez les annonces, les informations
+                    et les principales étapes de développement
+                    du projet.
                 </p>
+
             </article>
 
-            <article class="publication">
-                <small>Documents</small>
-                <h3>Textes et propositions</h3>
+            <article class="communication-card">
+
+                <small>02 — Identité visuelle</small>
+
+                <h3>Nos supports visuels</h3>
+
                 <p>
-                    Les documents de réflexion et les propositions
-                    seront progressivement ajoutés.
+                    Découvrez l'emblème, les éléments graphiques
+                    et les supports de communication
+                    d'Impulsion Nationale.
                 </p>
+
             </article>
 
-            <article class="publication">
-                <small>Actualités</small>
-                <h3>Communications</h3>
+            <article class="communication-card">
+
+                <small>03 — Documentation</small>
+
+                <h3>Nos documents</h3>
+
                 <p>
-                    Retrouvez ici les futures informations
-                    et communications publiques du projet.
+                    Consultez les documents de présentation
+                    et les ressources publiques du projet.
                 </p>
+
+            </article>
+
+            <article class="communication-card">
+
+                <small>04 — Audiovisuel</small>
+
+                <h3>Nos prochaines réalisations</h3>
+
+                <p>
+                    De nouvelles productions audiovisuelles
+                    viendront progressivement compléter
+                    notre communication.
+                </p>
+
             </article>
 
         </div>
@@ -1176,6 +1314,7 @@ footer {
 </section>
 
 <!-- CONTACT -->
+
 <section class="content-section contact" id="contact">
 
     <div class="container reveal">
@@ -1190,6 +1329,7 @@ footer {
 
             <div>
                 <h3>Impulsion Nationale</h3>
+
                 <p>
                     Les coordonnées et les liens officiels
                     seront ajoutés prochainement.
@@ -1209,11 +1349,13 @@ footer {
 </main>
 
 <!-- PIED DE PAGE -->
+
 <footer>
 
     <div class="footer-main">
 
         <div class="footer-brand">
+
             <img src="logo-impulsion-nationale.png"
                  alt="Logo Impulsion Nationale">
 
@@ -1221,6 +1363,7 @@ footer {
                 <strong>IMPULSION NATIONALE</strong>
                 <span>Liberté · Autorité · Souveraineté</span>
             </div>
+
         </div>
 
         <a href="#accueil" class="btn btn-outline">
@@ -1230,8 +1373,11 @@ footer {
     </div>
 
     <div class="footer-bottom">
+
         <span>© 2026 — Impulsion Nationale</span>
+
         <span>Site de présentation — Projet en construction</span>
+
     </div>
 
 </footer>
@@ -1244,17 +1390,25 @@ const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
 
-    menuToggle.textContent =
-        navLinks.classList.contains("open") ? "✕ FERMER" : "☰ MENU";
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.textContent = isOpen ? "✕ FERMER" : "☰ MENU";
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
 });
 
 navLinks.querySelectorAll("a").forEach(link => {
+
     link.addEventListener("click", () => {
+
         navLinks.classList.remove("open");
+
         menuToggle.textContent = "☰ MENU";
+        menuToggle.setAttribute("aria-expanded", "false");
+
     });
+
 });
 
 /* ANIMATIONS AU DEFILEMENT */
@@ -1264,8 +1418,10 @@ const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
 
         if (entry.isIntersecting) {
+
             entry.target.classList.add("visible");
             observer.unobserve(entry.target);
+
         }
 
     });
@@ -1290,10 +1446,12 @@ const activeObserver = new IntersectionObserver((entries) => {
         if (entry.isIntersecting) {
 
             navItems.forEach(link => {
+
                 link.classList.toggle(
                     "active",
                     link.getAttribute("href") === "#" + entry.target.id
                 );
+
             });
 
         }
