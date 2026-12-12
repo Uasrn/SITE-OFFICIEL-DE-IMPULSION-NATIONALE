@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -673,26 +674,117 @@ section.content-section {
     background: var(--navy);
 }
 
-.contact-panel {
-    margin-top: 40px;
+.contact .section-intro {
+    color: #aab7c8;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 50px;
+    align-items: stretch;
+}
+
+.contact-card {
+    padding: 32px 27px;
     border: 1px solid rgba(201,164,92,.35);
-    padding: 45px;
+    border-top: 4px solid var(--gold);
+    background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+    display: flex;
+    flex-direction: column;
+    transition: .35s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 40px rgba(0,0,0,.18);
+}
+
+.contact-number {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    background: linear-gradient(110deg, rgba(255,255,255,.035), transparent);
+    justify-content: center;
+    margin: 24px 0 20px;
+    border: 1px solid rgba(201,164,92,.5);
+    background: rgba(201,164,92,.08);
+    color: var(--gold-light);
+    font-size: 25px;
 }
 
-.contact-panel h3 {
+.contact-card h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 26px;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 14px;
 }
 
-.contact-panel p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-top: 10px;
+.contact-card p {
+    color: #aab7c8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-divider {
+    height: 1px;
+    background: rgba(255,255,255,.12);
+    margin: 25px 0 20px;
+}
+
+.contact-detail {
+    display: block;
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    margin-bottom: 22px;
+}
+
+.contact-detail:hover {
+    color: white;
+}
+
+.contact-button {
+    width: 100%;
+    margin-top: auto;
+    text-align: center;
+    font-size: 10px;
+    padding: 14px 12px;
+}
+
+.contact-status {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    padding: 7px 10px;
+    border: 1px solid rgba(201,164,92,.35);
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-note {
+    margin-top: 30px;
+    padding: 22px 25px;
+    border-left: 3px solid var(--gold);
+    background: rgba(255,255,255,.045);
+    color: #aab7c8;
+    font-size: 13px;
+    line-height: 1.8;
 }
 
 /* FOOTER */
@@ -795,11 +887,13 @@ footer {
         gap: 25px;
     }
 
-    .support-grid {
+    .support-grid,
+    .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .support-card:last-child {
+    .support-card:last-child,
+    .contact-card:last-child {
         grid-column: 1 / -1;
     }
 }
@@ -852,19 +946,15 @@ footer {
     }
 
     .values-grid,
-    .ideas-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .organization-grid {
+    .ideas-grid,
+    .organization-grid,
+    .support-grid,
+    .contact-grid {
         grid-template-columns: 1fr;
     }
 
-    .support-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .support-card:last-child {
+    .support-card:last-child,
+    .contact-card:last-child {
         grid-column: auto;
     }
 }
@@ -910,18 +1000,13 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .support-card {
+    .support-card,
+    .contact-card {
         padding: 28px 23px;
     }
 
     .communication-note {
         align-items: flex-start;
-    }
-
-    .contact-panel {
-        padding: 28px;
-        align-items: flex-start;
-        flex-direction: column;
     }
 
     .motto {
@@ -1449,21 +1534,125 @@ footer {
             Entrer en contact.
         </h2>
 
-        <div class="contact-panel">
+        <p class="section-intro">
+            Retrouvez les informations permettant de joindre
+            le projet et de suivre la mise en place de ses
+            différents moyens de communication.
+        </p>
 
-            <div>
-                <h3>Impulsion Nationale</h3>
+        <div class="contact-grid">
+
+            <!-- CARTE 1 : NOUS ECRIRE -->
+
+            <article class="contact-card">
+
+                <div class="contact-number">
+                    ESPACE 01 — COURRIEL
+                </div>
+
+                <div class="contact-icon">✉</div>
+
+                <h3>Nous écrire</h3>
 
                 <p>
-                    Les coordonnées et les liens officiels
-                    seront ajoutés prochainement.
+                    Pour toute question générale ou demande
+                    d'information concernant la présentation
+                    du projet, vous pouvez nous contacter par e-mail.
                 </p>
-            </div>
 
-            <a href="#accueil" class="btn">
-                Retour à l'accueil
-            </a>
+                <div class="contact-divider"></div>
 
+                <a class="contact-detail"
+                   href="mailto:impulsionnationale@gmail.com">
+                    impulsionnationale@gmail.com
+                </a>
+
+                <a class="btn contact-button"
+                   href="mailto:impulsionnationale@gmail.com">
+                    Envoyer un e-mail
+                </a>
+
+            </article>
+
+            <!-- CARTE 2 : FORMULAIRE -->
+
+            <article class="contact-card">
+
+                <div class="contact-number">
+                    ESPACE 02 — FORMULAIRE
+                </div>
+
+                <div class="contact-icon">▤</div>
+
+                <h3>Formulaire de contact</h3>
+
+                <p>
+                    Un formulaire de contact pourra être proposé
+                    ultérieurement afin de faciliter les demandes
+                    et les échanges avec le projet.
+                </p>
+
+                <div class="contact-divider"></div>
+
+                <span class="contact-status">
+                    Prochainement disponible
+                </span>
+
+                <p>
+                    Dans l'attente de sa mise en place,
+                    l'adresse e-mail reste le moyen de contact
+                    disponible.
+                </p>
+
+                <a class="btn btn-outline contact-button"
+                   href="mailto:impulsionnationale@gmail.com">
+                    Nous contacter par e-mail
+                </a>
+
+            </article>
+
+            <!-- CARTE 3 : INFORMATIONS -->
+
+            <article class="contact-card">
+
+                <div class="contact-number">
+                    ESPACE 03 — INFORMATIONS
+                </div>
+
+                <div class="contact-icon">ⓘ</div>
+
+                <h3>Informations générales</h3>
+
+                <p>
+                    Impulsion Nationale est actuellement un projet
+                    politique en construction. Ce site constitue
+                    une plateforme de présentation de son identité,
+                    de ses principes et de ses réflexions.
+                </p>
+
+                <div class="contact-divider"></div>
+
+                <p>
+                    À ce stade, le projet ne constitue pas
+                    une formation politique dotée d'un statut
+                    juridique propre.
+                </p>
+
+                <a href="#demarche"
+                   class="btn btn-outline contact-button">
+                    Découvrir notre démarche
+                </a>
+
+            </article>
+
+        </div>
+
+        <div class="contact-note">
+            <strong>À savoir :</strong>
+            les échanges par e-mail doivent rester limités
+            aux informations nécessaires à la demande.
+            Évitez de transmettre des données personnelles
+            sensibles.
         </div>
 
     </div>
@@ -1594,6 +1783,3 @@ sections.forEach(section => {
 
 </body>
 </html>
-
-
-
