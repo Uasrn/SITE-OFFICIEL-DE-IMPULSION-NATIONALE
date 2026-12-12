@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -533,91 +534,142 @@ section.content-section {
     color: #647084;
 }
 
-/* PRESENTATION YOUTUBE */
+/* GRILLE DES TROIS ESPACES */
 
-.youtube-feature {
-    margin-top: 45px;
-    padding: 45px;
-    background:
-        radial-gradient(circle at 90% 20%, rgba(201,164,92,.14), transparent 35%),
-        linear-gradient(120deg, #07162d, #102747);
-    color: white;
-    border: 1px solid rgba(201,164,92,.35);
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 55px;
+    align-items: stretch;
+}
+
+.support-card {
+    background: white;
+    border: 1px solid #e1e4e9;
+    border-top: 4px solid var(--gold);
+    padding: 32px 27px;
+    display: flex;
+    flex-direction: column;
+    transition: .35s;
     position: relative;
     overflow: hidden;
 }
 
-.youtube-feature h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(26px, 4vw, 36px);
-    margin: 18px 0 15px;
+.support-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(7,22,45,.10);
 }
 
-.youtube-feature p {
-    color: #b8c5d5;
-    line-height: 1.9;
-    max-width: 650px;
-    font-size: 14px;
-}
-
-.youtube-label {
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.youtube-buttons {
-    display: flex;
-    gap: 13px;
-    flex-wrap: wrap;
-    margin-top: 27px;
-}
-
-.youtube-feature .btn-outline {
-    border-color: rgba(255,255,255,.4);
-}
-
-/* GRILLE COMMUNICATION */
-
-.communication-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-    margin-top: 28px;
-}
-
-.communication-card {
-    background: white;
-    padding: 35px;
-    border: 1px solid #e3e6eb;
-    border-top: 3px solid var(--gold);
-    transition: .3s;
-}
-
-.communication-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 15px 30px rgba(7,22,45,.08);
-}
-
-.communication-card small {
+.support-number {
+    font-size: 11px;
     color: #a17b36;
-    font-weight: 800;
     letter-spacing: 2px;
-    text-transform: uppercase;
-    font-size: 10px;
+    font-weight: 800;
 }
 
-.communication-card h3 {
-    font-family: 'Playfair Display', serif;
+.support-icon {
+    width: 55px;
+    height: 55px;
+    border: 1px solid rgba(201,164,92,.5);
+    background: #fbf8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-size: 25px;
-    margin: 18px 0 12px;
+    color: #a17b36;
+    margin: 24px 0 20px;
 }
 
-.communication-card p {
+.support-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.support-description {
     color: #6d798b;
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.support-divider {
+    height: 1px;
+    background: #e9e9e9;
+    margin: 25px 0 20px;
+}
+
+.support-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.support-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 13px;
+    background: #f7f7f5;
+    border: 1px solid #ecece8;
+    color: #34445a;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .25s;
+}
+
+.support-link:hover {
+    background: #f3ead8;
+    border-color: var(--gold);
+    color: var(--navy);
+}
+
+.support-link span:last-child {
+    color: #a17b36;
+    font-size: 17px;
+}
+
+.support-link.disabled {
+    color: #9ba3ae;
+    cursor: default;
+}
+
+.support-link.disabled:hover {
+    background: #f7f7f5;
+    border-color: #ecece8;
+}
+
+.support-button {
+    margin-top: auto;
+    width: 100%;
+    font-size: 10px;
+    padding: 14px 12px;
+}
+
+/* BANDEAU INFORMATION */
+
+.communication-note {
+    margin-top: 35px;
+    padding: 23px 27px;
+    border-left: 3px solid var(--gold);
+    background: #ebe9e2;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.communication-note-icon {
+    font-size: 24px;
+    color: #a17b36;
+}
+
+.communication-note p {
+    color: #596679;
+    font-size: 13px;
     line-height: 1.8;
 }
 
@@ -748,6 +800,14 @@ footer {
     .hero-container {
         gap: 25px;
     }
+
+    .support-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .support-card:last-child {
+        grid-column: 1 / -1;
+    }
 }
 
 @media (max-width: 800px) {
@@ -805,6 +865,14 @@ footer {
     .organization-grid {
         grid-template-columns: 1fr;
     }
+
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .support-card:last-child {
+        grid-column: auto;
+    }
 }
 
 @media (max-width: 560px) {
@@ -844,18 +912,16 @@ footer {
 
     .approach-grid,
     .values-grid,
-    .ideas-grid,
-    .communication-grid {
+    .ideas-grid {
         grid-template-columns: 1fr;
     }
 
-    .youtube-feature {
-        padding: 28px;
+    .support-card {
+        padding: 28px 23px;
     }
 
-    .youtube-buttons {
-        flex-direction: column;
-        align-items: stretch;
+    .communication-note {
+        align-items: flex-start;
     }
 
     .contact-panel {
@@ -1201,111 +1267,171 @@ footer {
         <div class="section-label">05 — Communication</div>
 
         <h2 class="section-title">
-            Suivre et découvrir Impulsion Nationale.
+            Nos supports et nos publications.
         </h2>
 
         <p class="section-intro">
-            Retrouvez les différents supports de communication,
-            les actualités et les réalisations publiques
-            d'Impulsion Nationale.
+            Un espace dédié aux différentes ressources publiques
+            d'Impulsion Nationale. Retrouvez ici les productions
+            audiovisuelles, les documents de référence et les
+            communications relatives au développement du projet.
         </p>
 
-        <!-- CHAINE YOUTUBE -->
+        <!-- TROIS ESPACES -->
 
-        <div class="youtube-feature">
+        <div class="support-grid">
 
-            <div class="youtube-label">
-                NOTRE CHAÎNE YOUTUBE
-            </div>
+            <!-- ESPACE 1 : YOUTUBE -->
 
-            <h3>
-                Impulsion Nationale sur YouTube
-            </h3>
+            <article class="support-card">
 
-            <p>
-                Découvrez notre première vidéo de présentation
-                et suivez les prochaines réalisations audiovisuelles
-                du projet.
-            </p>
+                <div class="support-number">
+                    ESPACE 01 — AUDIOVISUEL
+                </div>
 
-            <div class="youtube-buttons">
+                <div class="support-icon">▶</div>
 
-                <a href="https://www.youtube.com/watch?v=q_Rm4NlVQqM"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn">
-                    ▶ Découvrir notre première vidéo
-                </a>
+                <h3>Notre chaîne YouTube</h3>
+
+                <p class="support-description">
+                    Retrouvez les vidéos de présentation,
+                    les productions audiovisuelles et les
+                    prochaines publications de la chaîne.
+                </p>
+
+                <div class="support-divider"></div>
+
+                <div class="support-list">
+
+                    <a href="https://www.youtube.com/watch?v=q_Rm4NlVQqM"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="support-link">
+                        <span>Première vidéo de présentation</span>
+                        <span>↗</span>
+                    </a>
+
+                    <a href="https://www.youtube.com/@IMPULSIONNATIONALE"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="support-link">
+                        <span>Chaîne YouTube officielle</span>
+                        <span>↗</span>
+                    </a>
+
+                </div>
 
                 <a href="https://www.youtube.com/@IMPULSIONNATIONALE"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="btn btn-outline">
-                    Visiter notre chaîne
+                   class="btn support-button">
+                    Accéder à la chaîne
                 </a>
 
-            </div>
+            </article>
+
+            <!-- ESPACE 2 : DOCUMENTS -->
+
+            <article class="support-card">
+
+                <div class="support-number">
+                    ESPACE 02 — DOCUMENTATION
+                </div>
+
+                <div class="support-icon">▤</div>
+
+                <h3>Documents officiels du projet</h3>
+
+                <p class="support-description">
+                    Consultez les documents de référence permettant
+                    de comprendre la présentation, le fonctionnement
+                    et les orientations du projet.
+                </p>
+
+                <div class="support-divider"></div>
+
+                <div class="support-list">
+
+                    <div class="support-link disabled">
+                        <span>Charte du projet</span>
+                        <span>—</span>
+                    </div>
+
+                    <div class="support-link disabled">
+                        <span>Manifestation d'intérêt</span>
+                        <span>—</span>
+                    </div>
+
+                    <div class="support-link disabled">
+                        <span>Autres documents de référence</span>
+                        <span>—</span>
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="btn support-button">
+                    Documents à venir
+                </a>
+
+            </article>
+
+            <!-- ESPACE 3 : ACTUALITES -->
+
+            <article class="support-card">
+
+                <div class="support-number">
+                    ESPACE 03 — INFORMATIONS
+                </div>
+
+                <div class="support-icon">✧</div>
+
+                <h3>Actualités et communications</h3>
+
+                <p class="support-description">
+                    Retrouvez les informations publiques,
+                    les annonces et les principales évolutions
+                    du projet au fil de son développement.
+                </p>
+
+                <div class="support-divider"></div>
+
+                <div class="support-list">
+
+                    <div class="support-link disabled">
+                        <span>Annonces et actualités</span>
+                        <span>—</span>
+                    </div>
+
+                    <div class="support-link disabled">
+                        <span>Informations générales</span>
+                        <span>—</span>
+                    </div>
+
+                    <div class="support-link disabled">
+                        <span>Évolutions du projet</span>
+                        <span>—</span>
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="btn support-button">
+                    Informations à venir
+                </a>
+
+            </article>
 
         </div>
 
-        <!-- AUTRES SUPPORTS -->
+        <div class="communication-note">
 
-        <div class="communication-grid">
+            <div class="communication-note-icon">ⓘ</div>
 
-            <article class="communication-card">
-
-                <small>01 — Actualités</small>
-
-                <h3>Nos communications</h3>
-
-                <p>
-                    Retrouvez les annonces, les informations
-                    et les principales étapes de développement
-                    du projet.
-                </p>
-
-            </article>
-
-            <article class="communication-card">
-
-                <small>02 — Identité visuelle</small>
-
-                <h3>Nos supports visuels</h3>
-
-                <p>
-                    Découvrez l'emblème, les éléments graphiques
-                    et les supports de communication
-                    d'Impulsion Nationale.
-                </p>
-
-            </article>
-
-            <article class="communication-card">
-
-                <small>03 — Documentation</small>
-
-                <h3>Nos documents</h3>
-
-                <p>
-                    Consultez les documents de présentation
-                    et les ressources publiques du projet.
-                </p>
-
-            </article>
-
-            <article class="communication-card">
-
-                <small>04 — Audiovisuel</small>
-
-                <h3>Nos prochaines réalisations</h3>
-
-                <p>
-                    De nouvelles productions audiovisuelles
-                    viendront progressivement compléter
-                    notre communication.
-                </p>
-
-            </article>
+            <p>
+                Cet espace sera enrichi progressivement.
+                Les documents et les communications seront accessibles
+                directement depuis les rubriques correspondantes
+                lorsqu'ils seront publiés.
+            </p>
 
         </div>
 
