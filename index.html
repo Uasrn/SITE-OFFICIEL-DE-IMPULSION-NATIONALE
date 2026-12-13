@@ -532,12 +532,15 @@ section.content-section {
     color: #647084;
 }
 
+/* Deux espaces de communication */
+
 .support-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
     margin-top: 55px;
     align-items: stretch;
+    max-width: 1000px;
 }
 
 .support-card {
@@ -895,12 +898,10 @@ footer {
         gap: 25px;
     }
 
-    .support-grid,
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .support-card:last-child,
     .contact-card:last-child {
         grid-column: 1 / -1;
     }
@@ -965,7 +966,6 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .support-card:last-child,
     .contact-card:last-child {
         grid-column: auto;
     }
@@ -1367,10 +1367,10 @@ footer {
         </h2>
 
         <p class="section-intro">
-            Un espace dédié aux différentes ressources publiques
-            d'Impulsion Nationale. Retrouvez ici les productions
-            audiovisuelles, les documents de référence et les
-            communications relatives au développement du projet.
+            Un espace dédié aux supports de communication et aux
+            documents de référence d'Impulsion Nationale.
+            Retrouvez les productions audiovisuelles ainsi que
+            les documents permettant de découvrir le projet.
         </p>
 
         <div class="support-grid">
@@ -1475,55 +1475,6 @@ footer {
 
             </article>
 
-            <!-- ESPACE 3 : IN ACTUALITES -->
-
-            <article class="support-card">
-
-                <div class="support-number">
-                    ESPACE 03 — IN ACTUALITÉS
-                </div>
-
-                <div class="support-icon">✧</div>
-
-                <h3>Actualités et articles</h3>
-
-                <p class="support-description">
-                    Retrouvez les actualités de politique intérieure,
-                    les informations géopolitiques internationales
-                    et les articles rédigés pour cette plateforme.
-                </p>
-
-                <div class="support-divider"></div>
-
-                <div class="support-list">
-
-                    <a href="actualites.html#politique"
-                       class="support-link">
-                        <span>Politique intérieure</span>
-                        <span>↗</span>
-                    </a>
-
-                    <a href="actualites.html#geopolitique"
-                       class="support-link">
-                        <span>Géopolitique mondiale</span>
-                        <span>↗</span>
-                    </a>
-
-                    <a href="actualites.html#articles"
-                       class="support-link">
-                        <span>Nos articles</span>
-                        <span>↗</span>
-                    </a>
-
-                </div>
-
-                <a href="actualites.html"
-                   class="btn support-button">
-                    Consulter IN Actualités
-                </a>
-
-            </article>
-
         </div>
 
         <div class="communication-note">
@@ -1532,9 +1483,11 @@ footer {
 
             <p>
                 Cet espace sera enrichi progressivement.
-                Les documents et les communications seront accessibles
-                directement depuis les rubriques correspondantes
-                lorsqu'ils seront publiés.
+                Les vidéos et les documents de référence seront
+                accessibles directement depuis les rubriques
+                correspondantes lorsqu'ils seront publiés.
+                Les actualités et les articles disposent d'un
+                espace indépendant : IN Actualités.
             </p>
 
         </div>
@@ -1812,5 +1765,4 @@ sections.forEach(section => {
 
 </body>
 </html>
-
 
