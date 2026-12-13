@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IN Actualités | Impulsion Nationale</title>
+<meta name="description" content="Actualités politiques françaises, géopolitiques internationales et articles d'Impulsion Nationale.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #07162d;
+    --navy-light: #102747;
+    --gold: #c9a45c;
+    --gold-light: #e4c987;
+    --white: #ffffff;
+    --cream: #f5f4f0;
+    --text: #17243a;
+    --muted: #9aa8bb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(7,22,45,.97);
+    border-bottom: 1px solid rgba(201,164,92,.25);
+    backdrop-filter: blur(15px);
+}
+
+.navbar {
+    max-width: 1300px;
+    min-height: 82px;
+    margin: auto;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.brand-name {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.brand-name span {
+    display: block;
+    color: var(--gold);
+}
+
+.back-link {
+    border: 1px solid rgba(255,255,255,.25);
+    padding: 12px 17px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.back-link:hover {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+}
+
+/* INTRODUCTION */
+
+.hero {
+    padding: 95px 7% 85px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 20%, rgba(201,164,92,.15), transparent 40%),
+        linear-gradient(130deg, #07162d, #102747);
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 75px);
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+}
+
+.hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #b9c5d4;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* SOMMAIRE */
+
+.categories {
+    background: var(--gold);
+    padding: 17px 5%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.categories a {
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.categories a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+
+.news-section {
+    padding: 85px 7%;
+}
+
+.news-section.light {
+    background: var(--cream);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 47px);
+    line-height: 1.2;
+}
+
+.section-intro {
+    max-width: 750px;
+    margin-top: 17px;
+    color: #aab7c8;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.light .section-intro {
+    color: #69768a;
+}
+
+.news-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 25px;
+    color: #aab7c8;
+    font-size: 11px;
+}
+
+.light .news-status {
+    color: #69768a;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #4aa879;
+    border-radius: 50%;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 38px;
+}
+
+.news-card {
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(255,255,255,.12);
+    border-top: 3px solid var(--gold);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    min-height: 225px;
+    transition: .3s;
+}
+
+.light .news-card {
+    background: white;
+    border: 1px solid #e3e5e8;
+    border-top: 3px solid var(--gold);
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.09);
+}
+
+.news-meta {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.news-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 13px;
+}
+
+.news-card p {
+    color: #aab7c8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.light .news-card p {
+    color: #69768a;
+}
+
+.news-card a {
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: auto;
+}
+
+.light .news-card a {
+    color: #987331;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+
+.empty-state {
+    margin-top: 35px;
+    padding: 28px;
+    border: 1px dashed rgba(201,164,92,.45);
+    color: #aab7c8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.light .empty-state {
+    color: #69768a;
+    border-color: #d7c49c;
+}
+
+.article-placeholder {
+    margin-top: 35px;
+    padding: 35px;
+    background: white;
+    border-left: 4px solid var(--gold);
+    color: #69768a;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.refresh-button {
+    margin-top: 20px;
+    border: 1px solid var(--gold);
+    background: var(--gold);
+    color: var(--navy);
+    padding: 12px 18px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.refresh-button:hover {
+    background: var(--gold-light);
+}
+
+/* NOTE */
+
+.editorial-note {
+    margin-top: 35px;
+    padding: 22px;
+    background: rgba(255,255,255,.05);
+    border-left: 3px solid var(--gold);
+    color: #aab7c8;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #040e1e;
+    padding: 35px 7%;
+    border-top: 1px solid rgba(201,164,92,.25);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #8390a3;
+    font-size: 11px;
+}
+
+.footer-content strong {
+    color: var(--gold);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+    .navbar {
+        min-height: 72px;
+    }
+
+    .brand img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .brand-name {
+        font-size: 11px;
+    }
+
+    .news-section {
+        padding: 65px 6%;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categories {
+        gap: 15px;
+    }
+
+    .categories a {
+        font-size: 9px;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="logo-impulsion-nationale.png" alt="Logo Impulsion Nationale">
+            <div class="brand-name">
+                IMPULSION
+                <span>NATIONALE</span>
+            </div>
+        </a>
+
+        <a href="index.html" class="back-link">
+            ← Retour au site
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="eyebrow">Le fil d'information</div>
+
+    <h1>
+        IN <span>ACTUALITÉS.</span>
+    </h1>
+
+    <p>
+        Retrouvez les actualités consacrées à la politique intérieure,
+        à la géopolitique mondiale ainsi que les articles publiés
+        directement dans cet espace.
+    </p>
+</section>
+
+<nav class="categories">
+    <a href="#politique">Politique intérieure</a>
+    <a href="#geopolitique">Géopolitique mondiale</a>
+    <a href="#articles">Articles</a>
+</nav>
+
+<!-- POLITIQUE INTERIEURE -->
+
+<section class="news-section" id="politique">
+    <div class="container">
+
+        <div class="section-label">01 — France</div>
+
+        <h2 class="section-title">Politique intérieure</h2>
+
+        <p class="section-intro">
+            Les principales informations relatives à la vie politique,
+            aux institutions et aux débats publics en France.
+        </p>
+
+        <div class="news-status">
+            <span class="status-dot"></span>
+            <span id="status-politique">En attente du flux d'actualités automatique</span>
+        </div>
+
+        <div class="news-grid" id="news-politique"></div>
+
+        <div class="empty-state" id="empty-politique">
+            Le flux d'actualités sera affiché ici dès que le système
+            automatique aura été installé et aura récupéré ses premières données.
+        </div>
+
+    </div>
+</section>
+
+<!-- GEOPOLITIQUE -->
+
+<section class="news-section light" id="geopolitique">
+    <div class="container">
+
+        <div class="section-label">02 — International</div>
+
+        <h2 class="section-title">Géopolitique mondiale</h2>
+
+        <p class="section-intro">
+            Les informations internationales, les relations entre États,
+            les enjeux diplomatiques et les évolutions géopolitiques.
+        </p>
+
+        <div class="news-status">
+            <span class="status-dot"></span>
+            <span id="status-geopolitique">En attente du flux d'actualités automatique</span>
+        </div>
+
+        <div class="news-grid" id="news-geopolitique"></div>
+
+        <div class="empty-state" id="empty-geopolitique">
+            Le flux d'actualités sera affiché ici dès que le système
+            automatique aura été installé et aura récupéré ses premières données.
+        </div>
+
+    </div>
+</section>
+
+<!-- ARTICLES -->
+
+<section class="news-section" id="articles">
+    <div class="container">
+
+        <div class="section-label">03 — Publications</div>
+
+        <h2 class="section-title">Articles</h2>
+
+        <p class="section-intro">
+            Un espace réservé aux articles et aux textes rédigés
+            et publiés directement par Impulsion Nationale.
+        </p>
+
+        <div class="article-placeholder">
+            <strong>Bienvenue dans l'espace Articles.</strong>
+            <br><br>
+            Aucun article n'a encore été publié dans cette rubrique.
+            Les textes seront ajoutés manuellement et présentés ici
+            au fil des publications.
+        </div>
+
+    </div>
+</section>
+
+<section class="news-section" style="padding-top:0;">
+    <div class="container">
+
+        <div class="editorial-note">
+            <strong>À propos des informations :</strong>
+            les actualités des deux premiers espaces seront récupérées
+            automatiquement auprès de médias externes. Les titres et
+            extraits resteront attribués à leurs sources originales.
+            Les liens renverront vers les publications des médias concernés.
+            Leur présence sur cette page ne signifie pas qu'Impulsion Nationale
+            approuve leur contenu.
+        </div>
+
+        <button class="refresh-button" id="refreshButton">
+            ACTUALISER LES ACTUALITÉS
+        </button>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <strong>IMPULSION NATIONALE</strong>
+        <span>© 2026 — Site de présentation</span>
+        <a href="index.html">Retour à l'accueil ↑</a>
+    </div>
+</footer>
+
+<script>
+const dataUrl = "data/actualites.json";
+
+function formatDate(value) {
+    if (!value) return "Date non précisée";
+
+    const date = new Date(value);
+
+    if (Number.isNaN(date.getTime())) return "Date non précisée";
+
+    return date.toLocaleString("fr-FR", {
+        dateStyle: "medium",
+        timeStyle: "short"
+    });
+}
+
+function createCard(item) {
+    const article = document.createElement("article");
+    article.className = "news-card";
+
+    const meta = document.createElement("div");
+    meta.className = "news-meta";
+    meta.textContent = (item.source || "Source") + " · " + formatDate(item.date);
+
+    const title = document.createElement("h3");
+    title.textContent = item.title || "Actualité sans titre";
+
+    const description = document.createElement("p");
+    description.textContent = item.description || "Consultez la publication originale pour davantage d'informations.";
+
+    const link = document.createElement("a");
+    link.href = item.url || "#";
+    link.textContent = "Lire l'article original ↗";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    article.append(meta, title, description, link);
+
+    return article;
+}
+
+function displayCategory(items, category) {
+    const container = document.getElementById("news-" + category);
+    const empty = document.getElementById("empty-" + category);
+    const status = document.getElementById("status-" + category);
+
+    container.replaceChildren();
+
+    if (!Array.isArray(items) || items.length === 0) {
+        empty.hidden = false;
+        status.textContent = "Aucune actualité disponible pour le moment";
+        return;
+    }
+
+    empty.hidden = true;
+
+    items.forEach(item => {
+        container.appendChild(createCard(item));
+    });
+
+    status.textContent = items.length + " actualité(s) récupérée(s) automatiquement";
+}
+
+async function loadNews() {
+    const button = document.getElementById("refreshButton");
+    button.disabled = true;
+    button.textContent = "CHARGEMENT...";
+
+    try {
+        const response = await fetch(dataUrl + "?t=" + Date.now(), {
+            cache: "no-store"
+        });
+
+        if (!response.ok) {
+            throw new Error("Fichier d'actualités indisponible");
+        }
+
+        const data = await response.json();
+
+        displayCategory(data.politique || [], "politique");
+        displayCategory(data.geopolitique || [], "geopolitique");
+
+    } catch (error) {
+        document.getElementById("status-politique").textContent =
+            "Le système automatique n'est pas encore connecté";
+
+        document.getElementById("status-geopolitique").textContent =
+            "Le système automatique n'est pas encore connecté";
+    } finally {
+        button.disabled = false;
+        button.textContent = "ACTUALISER LES ACTUALITÉS";
+    }
+}
+
+document.getElementById("refreshButton").addEventListener("click", loadNews);
+
+loadNews();
+</script>
+
+</body>
+</html>
