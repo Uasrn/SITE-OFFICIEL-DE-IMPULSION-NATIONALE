@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -65,7 +64,7 @@ header {
 
 .navbar {
     max-width: 1350px;
-    height: 82px;
+    min-height: 82px;
     margin: auto;
     padding: 0 5%;
     display: flex;
@@ -101,7 +100,7 @@ header {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 27px;
+    gap: 23px;
 }
 
 .nav-links a {
@@ -830,6 +829,13 @@ footer {
     margin-top: 4px;
 }
 
+.footer-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
 .footer-bottom {
     max-width: 1200px;
     margin: 30px auto 0;
@@ -874,15 +880,17 @@ footer {
 
 /* RESPONSIVE */
 
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
     .nav-links {
-        gap: 15px;
+        gap: 13px;
     }
 
     .nav-links a {
-        font-size: 10px;
+        font-size: 9px;
     }
+}
 
+@media (max-width: 1000px) {
     .hero-container {
         gap: 25px;
     }
@@ -918,6 +926,10 @@ footer {
 
     .nav-links.open {
         display: flex;
+    }
+
+    .nav-links a {
+        font-size: 11px;
     }
 
     .hero {
@@ -961,7 +973,7 @@ footer {
 
 @media (max-width: 560px) {
     .navbar {
-        height: 72px;
+        min-height: 72px;
     }
 
     .brand img {
@@ -1017,6 +1029,10 @@ footer {
     .footer-bottom {
         flex-direction: column;
     }
+
+    .footer-actions {
+        width: 100%;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1060,6 +1076,7 @@ footer {
             <a href="#idees">Nos idées</a>
             <a href="#organisation">Organisation</a>
             <a href="#communication">Communication</a>
+            <a href="actualites.html">IN Actualités</a>
             <a href="#contact">Contact</a>
         </nav>
 
@@ -1458,47 +1475,51 @@ footer {
 
             </article>
 
-            <!-- ESPACE 3 : ACTUALITES -->
+            <!-- ESPACE 3 : IN ACTUALITES -->
 
             <article class="support-card">
 
                 <div class="support-number">
-                    ESPACE 03 — INFORMATIONS
+                    ESPACE 03 — IN ACTUALITÉS
                 </div>
 
                 <div class="support-icon">✧</div>
 
-                <h3>Actualités et communications</h3>
+                <h3>Actualités et articles</h3>
 
                 <p class="support-description">
-                    Retrouvez les informations publiques,
-                    les annonces et les principales évolutions
-                    du projet au fil de son développement.
+                    Retrouvez les actualités de politique intérieure,
+                    les informations géopolitiques internationales
+                    et les articles rédigés pour cette plateforme.
                 </p>
 
                 <div class="support-divider"></div>
 
                 <div class="support-list">
 
-                    <div class="support-link disabled">
-                        <span>Annonces et actualités</span>
-                        <span>—</span>
-                    </div>
+                    <a href="actualites.html#politique"
+                       class="support-link">
+                        <span>Politique intérieure</span>
+                        <span>↗</span>
+                    </a>
 
-                    <div class="support-link disabled">
-                        <span>Informations générales</span>
-                        <span>—</span>
-                    </div>
+                    <a href="actualites.html#geopolitique"
+                       class="support-link">
+                        <span>Géopolitique mondiale</span>
+                        <span>↗</span>
+                    </a>
 
-                    <div class="support-link disabled">
-                        <span>Évolutions du projet</span>
-                        <span>—</span>
-                    </div>
+                    <a href="actualites.html#articles"
+                       class="support-link">
+                        <span>Nos articles</span>
+                        <span>↗</span>
+                    </a>
 
                 </div>
 
-                <a href="#contact" class="btn support-button">
-                    Informations à venir
+                <a href="actualites.html"
+                   class="btn support-button">
+                    Consulter IN Actualités
                 </a>
 
             </article>
@@ -1679,9 +1700,17 @@ footer {
 
         </div>
 
-        <a href="#accueil" class="btn btn-outline">
-            Haut de page ↑
-        </a>
+        <div class="footer-actions">
+
+            <a href="actualites.html" class="btn">
+                IN Actualités
+            </a>
+
+            <a href="#accueil" class="btn btn-outline">
+                Haut de page ↑
+            </a>
+
+        </div>
 
     </div>
 
@@ -1783,3 +1812,5 @@ sections.forEach(section => {
 
 </body>
 </html>
+
+
