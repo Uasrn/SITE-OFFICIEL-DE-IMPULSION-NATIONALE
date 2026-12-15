@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,16 +8,11 @@
 <title>Impulsion Nationale | Projet politique en construction</title>
 
 <meta name="description" content="Site officiel d'Impulsion Nationale : découvrez un projet politique en construction, son identité, ses valeurs, ses orientations, ses propositions et ses actualités.">
-
 <meta name="robots" content="index, follow, max-image-preview:large">
-
 <meta name="author" content="Impulsion Nationale">
 
 <link rel="canonical" href="https://uasrn.github.io/SITE-OFFICIEL-DE-IMPULSION-NATIONALE/">
-
 <meta name="theme-color" content="#07162d">
-
-<!-- Référencement pour les réseaux sociaux -->
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -30,8 +26,6 @@
 <meta name="twitter:title" content="Impulsion Nationale | Projet politique en construction">
 <meta name="twitter:description" content="Découvrez Impulsion Nationale, son identité, ses valeurs et ses orientations.">
 <meta name="twitter:image" content="https://uasrn.github.io/SITE-OFFICIEL-DE-IMPULSION-NATIONALE/logo-impulsion-nationale.png">
-
-<!-- Données structurées -->
 
 <script type="application/ld+json">
 {
@@ -513,50 +507,148 @@ section.content-section {
     line-height: 1.8;
 }
 
-/* ORGANISATION */
+/* ORGANISATION — ORGANIGRAMME */
 
 .organization {
-    background: var(--navy-light);
+    background:
+        radial-gradient(circle at 50% 20%, rgba(201,164,92,.09), transparent 40%),
+        var(--navy-light);
 }
 
-.organization-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 65px;
-    margin-top: 45px;
-}
-
-.organization-copy p {
+.organization-intro {
     color: #b1bdcc;
+    max-width: 760px;
     line-height: 1.9;
+    margin-top: 20px;
     font-size: 15px;
 }
 
-.organization-box {
-    border: 1px solid rgba(201,164,92,.4);
-    padding: 38px;
-    background: rgba(255,255,255,.035);
+.org-chart {
+    max-width: 1000px;
+    margin: 65px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.org-card {
+    width: 100%;
+    max-width: 360px;
+    padding: 28px 23px;
     text-align: center;
+    background: linear-gradient(145deg, #102747, #07162d);
+    border: 1px solid rgba(201,164,92,.55);
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+    transition: .3s;
 }
 
-.organization-box img {
-    width: 110px;
-    height: 110px;
-    object-fit: contain;
-    border-radius: 50%;
-    margin-bottom: 20px;
+.org-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-light);
 }
 
-.organization-box h3 {
+.org-card.primary {
+    max-width: 460px;
+    padding: 38px 28px;
+    border: 2px solid var(--gold);
+    background: linear-gradient(145deg, #183456, #07162d);
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+
+.org-level {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.org-card h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 10px;
 }
 
-.organization-box p {
-    color: var(--muted);
+.org-card.primary h3 {
+    font-size: clamp(25px, 4vw, 34px);
+    color: var(--gold-light);
+    letter-spacing: 1px;
+}
+
+.org-title {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.org-nickname {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-style: italic;
+    margin-top: 9px;
+}
+
+.org-role {
+    color: #aab7c8;
     font-size: 13px;
-    margin-top: 10px;
+    line-height: 1.8;
+    margin-top: 14px;
+}
+
+.org-status {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 7px 12px;
+    border: 1px solid rgba(201,164,92,.4);
+    color: var(--gold-light);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.org-connector {
+    width: 2px;
+    height: 38px;
+    background: linear-gradient(var(--gold), rgba(201,164,92,.25));
+}
+
+.org-branch {
+    width: 75%;
+    height: 2px;
+    background: rgba(201,164,92,.65);
+}
+
+.org-functions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.org-functions .org-card {
+    max-width: none;
+    min-height: 210px;
+}
+
+.org-note {
+    max-width: 900px;
+    margin: 45px auto 0;
+    padding: 24px 27px;
+    border-left: 3px solid var(--gold);
+    background: rgba(255,255,255,.045);
+    color: #aab7c8;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.org-note strong {
+    color: var(--gold-light);
 }
 
 /* COMMUNICATION */
@@ -569,8 +661,6 @@ section.content-section {
 .communication .section-intro {
     color: #647084;
 }
-
-/* Trois espaces de communication */
 
 .support-grid {
     display: grid;
@@ -1009,6 +1099,21 @@ footer {
     }
 }
 
+@media (max-width: 700px) {
+    .org-functions {
+        grid-template-columns: 1fr;
+    }
+
+    .org-branch {
+        width: 2px;
+        height: 25px;
+    }
+
+    .org-card.primary {
+        max-width: 100%;
+    }
+}
+
 @media (max-width: 560px) {
     .navbar {
         min-height: 72px;
@@ -1359,32 +1464,169 @@ footer {
         <div class="section-label">04 — Organisation</div>
 
         <h2 class="section-title">
-            Une structure à présenter.
+            Une organisation structurée.
         </h2>
 
-        <div class="organization-grid">
+        <p class="organization-intro">
+            Découvrez l'organisation envisagée pour Impulsion Nationale,
+            les responsabilités associées à chaque fonction et les
+            principes de fonctionnement du projet.
+        </p>
 
-            <div class="organization-copy">
-                <p>
-                    Cette rubrique présentera progressivement
-                    l'organisation du projet, son fonctionnement,
-                    ses responsabilités et ses éventuelles instances.
+        <div class="org-chart">
+
+            <!-- DIRECTION DU PROJET -->
+
+            <article class="org-card primary">
+
+                <div class="org-level">Direction du projet</div>
+
+                <h3>ALESSIO SALVATI</h3>
+
+                <div class="org-title">
+                    Chef du projet politique
+                </div>
+
+                <div class="org-nickname">(Le Loup)</div>
+
+                <p class="org-role">
+                    Assure la direction générale du projet,
+                    sa représentation et le suivi de ses orientations.
                 </p>
+
+                <span class="org-status">Fonction fondatrice</span>
+
+            </article>
+
+            <div class="org-connector"></div>
+
+            <!-- DIRECTION GENERALE -->
+
+            <article class="org-card">
+
+                <div class="org-level">Coordination générale</div>
+
+                <h3>Directeur général</h3>
+
+                <p class="org-role">
+                    Coordonne le fonctionnement général,
+                    assure le suivi des activités et veille
+                    à la mise en œuvre des décisions.
+                </p>
+
+                <span class="org-status">Poste à pourvoir</span>
+
+            </article>
+
+            <div class="org-connector"></div>
+
+            <!-- DIRECTION ADJOINTE -->
+
+            <article class="org-card">
+
+                <div class="org-level">Direction adjointe</div>
+
+                <h3>Directeur général adjoint</h3>
+
+                <p class="org-role">
+                    Assiste le directeur général et participe
+                    à la coordination des différentes fonctions.
+                </p>
+
+                <span class="org-status">Poste à pourvoir</span>
+
+            </article>
+
+            <div class="org-connector"></div>
+
+            <div class="org-branch"></div>
+
+            <!-- FONCTIONS -->
+
+            <div class="org-functions">
+
+                <article class="org-card">
+
+                    <div class="org-level">Administration</div>
+
+                    <h3>Secrétaire général</h3>
+
+                    <p class="org-role">
+                        Assure le suivi administratif,
+                        la préparation des comptes rendus
+                        et le suivi des décisions.
+                    </p>
+
+                    <span class="org-status">Poste à pourvoir</span>
+
+                </article>
+
+                <article class="org-card">
+
+                    <div class="org-level">Communication</div>
+
+                    <h3>Responsable communication</h3>
+
+                    <p class="org-role">
+                        Coordonne les supports de communication,
+                        les publications et les informations publiques.
+                    </p>
+
+                    <span class="org-status">Poste à pourvoir</span>
+
+                </article>
+
+                <article class="org-card">
+
+                    <div class="org-level">Réflexion et documentation</div>
+
+                    <h3>Responsable des idées</h3>
+
+                    <p class="org-role">
+                        Coordonne la documentation et le travail
+                        de rédaction des propositions du projet.
+                    </p>
+
+                    <span class="org-status">Poste à pourvoir</span>
+
+                </article>
+
+                <article class="org-card">
+
+                    <div class="org-level">Organisation interne</div>
+
+                    <h3>Responsable organisation</h3>
+
+                    <p class="org-role">
+                        Participe à la préparation des activités
+                        et au suivi de l'organisation interne.
+                    </p>
+
+                    <span class="org-status">Poste à pourvoir</span>
+
+                </article>
+
             </div>
 
-            <div class="organization-box">
+        </div>
 
-                <img src="logo-impulsion-nationale.png"
-                     alt="Emblème Impulsion Nationale">
+        <div class="org-note">
 
-                <h3>Impulsion Nationale</h3>
+            <strong>Un fonctionnement collectif</strong><br>
 
-                <p>
-                    Organisation et fonctionnement :
-                    informations à compléter.
-                </p>
+            Les grandes décisions ont vocation à être discutées
+            et soumises au vote des participants, selon des règles
+            qui restent à définir. Les responsabilités et les
+            modalités de fonctionnement seront précisées au fur
+            et à mesure de la construction du projet.
 
-            </div>
+            <br><br>
+
+            <strong>Statut :</strong>
+            cet organigramme est prévisionnel.
+            Impulsion Nationale est actuellement un projet politique
+            en construction et ne constitue pas un parti juridiquement
+            déclaré.
 
         </div>
 
@@ -1412,8 +1654,6 @@ footer {
         </p>
 
         <div class="support-grid">
-
-            <!-- ESPACE 1 : YOUTUBE -->
 
             <article class="support-card">
 
@@ -1461,8 +1701,6 @@ footer {
                 </a>
 
             </article>
-
-            <!-- ESPACE 2 : DOCUMENTS -->
 
             <article class="support-card">
 
@@ -1512,8 +1750,6 @@ footer {
                 </a>
 
             </article>
-
-            <!-- ESPACE 3 : RESEAUX SOCIAUX -->
 
             <article class="support-card">
 
@@ -1603,8 +1839,6 @@ footer {
 
         <div class="contact-grid">
 
-            <!-- CARTE 1 : NOUS ECRIRE -->
-
             <article class="contact-card">
 
                 <div class="contact-number">
@@ -1634,8 +1868,6 @@ footer {
                 </a>
 
             </article>
-
-            <!-- CARTE 2 : FORMULAIRE -->
 
             <article class="contact-card">
 
@@ -1671,8 +1903,6 @@ footer {
                 </a>
 
             </article>
-
-            <!-- CARTE 3 : INFORMATIONS -->
 
             <article class="contact-card">
 
