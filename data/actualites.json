@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T23:29:48.948335+00:00",
+  "updated": "2026-12-17T03:27:41.492728+00:00",
   "politique": [
+    {
+      "title": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+      "description": "Le président algérien Abdelmadjid Tebboune a assuré mercredi que \"le temps viendra où l'indemnisation aura lieu\", alors que le gouvernement français a saisi le Conseil constitutionnel après l'adoption d'une loi facilitant l'indemnisation des victimes des essais nucléaires menés en Algérie et en Polynésie entre 1960 et 1996.",
+      "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+      "source": "France 24 France",
+      "date": "2026-12-17T02:40:47+00:00"
+    },
     {
       "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
       "description": "Le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris.",
@@ -98,22 +105,57 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
       "source": "France 24 France",
       "date": "2026-12-16T17:02:15+00:00"
-    },
-    {
-      "title": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-      "description": "La candidate du Rassemblement national à la présidentielle, Marine Le Pen, a estimé mercredi 16 décembre sur BFMTV qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\" quand il demande à son parti d'extrême droite d'avoir la \"décence\" de ne pas participer à l'hommage national rendu à Ginette Kolinka, une des ",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-      "source": "France 24 France",
-      "date": "2026-12-16T16:56:47+00:00"
     }
   ],
   "geopolitique": [
+    {
+      "title": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+      "description": "Le président algérien Abdelmadjid Tebboune a assuré mercredi que \"le temps viendra où l'indemnisation aura lieu\", alors que le gouvernement français a saisi le Conseil constitutionnel après l'adoption d'une loi facilitant l'indemnisation des victimes des essais nucléaires menés en Algérie et en Polynésie entre 1960 et 1996.",
+      "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+      "source": "France 24",
+      "date": "2026-12-17T02:40:47+00:00"
+    },
+    {
+      "title": "Guerre en Ukraine: Smila, ville d'accueil pour des milliers de personnes déplacées",
+      "description": "Près de 3,7 millions de personnes sont toujours déplacées à l'intérieur du pays, selon l'Organisation internationale pour les migrations. Pour beaucoup, l'exil dure : près de sept personnes déplacées sur dix ont quitté leur foyer depuis plus de deux ans. Dans le centre de l'Ukraine, Smila, important carrefour ferroviaire par lequel des milliers de ",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261217-guerre-en-ukraine-smila-ville-d-accueil-pour-des-milliers-de-personnes-d%C3%A9plac%C3%A9es",
+      "source": "RFI",
+      "date": "2026-12-17T00:13:32+00:00"
+    },
+    {
+      "title": "France: avant Noël, l'équilibre délicat des prix de l'alimentaire, entre prix en hausse et prix stables",
+      "description": "À quelques jours de Noël, les Français sont en plein préparatifs de leurs repas de fêtes. Mais avec la hausse des prix de l'énergie liés à la crise au Moyen-Orient, avec les mauvaises récoltes après un été caniculaire en Europe, et un pouvoir d'achat en berne, les traditionnels festins de fin d'année pourraient bien être compromis. En théorie du mo",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261217-france-avant-no%C3%ABl-l-%C3%A9quilibre-d%C3%A9licat-des-prix-de-l-alimentaire-entre-prix-en-hausse-et-prix-stables",
+      "source": "RFI",
+      "date": "2026-12-17T00:07:15+00:00"
+    },
+    {
+      "title": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
+      "description": "Le Parquet national financier (PNF) a dressé son réquisitoire au procès pour corruption de l'homme d'affaires breton et de deux de ses ex-collaborateurs devant le tribunal correctionnel de Paris dans l'affaire dite des « ports africains », mercredi 16 décembre : quatre ans de prison avec sursis et cinq ans d'interdiction de gérer ou administrer des",
+      "url": "https://www.rfi.fr/fr/afrique/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
+      "source": "RFI",
+      "date": "2026-12-16T23:46:21+00:00"
+    },
+    {
+      "title": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
+      "description": "Google va solder pour un milliard de dollars les poursuites de l'agence américaine de protection des consommateurs, qui lui reprochait d'avoir intégré par défaut des fonctionnalités d'IA à son moteur de recherche pour les élèves aux États-Unis. Les écoles et les parents auront accès à une version sans \"AI Overviews\" ni \"AI Mode\".",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "source": "France 24",
+      "date": "2026-12-16T23:41:38+00:00"
+    },
     {
       "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
       "description": "Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d'action iraniens, et que des projets d'attaques meurtrières liés à Téhéran ont été déjoués.",
       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
       "source": "France 24",
       "date": "2026-12-16T23:15:29+00:00"
+    },
+    {
+      "title": "L'Anomalie, le théâtre libre de Bertrand de Roffignac",
+      "description": "Le théâtre est un art foncièrement politique, et ce dans toutes ses dimensions. C'est le credo de Bertrand de Roffignac. Comédien et metteur en scène de 32 ans, il a monté une pièce intitulée Grand peur et misère de la Ve République dans un lieu culturel au fonctionnement atypique : l'Anomalie, un théâtre autonome et éphémère.",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261216-l-anomalie-le-th%C3%A9%C3%A2tre-libre-de-bertrand-de-roffignac",
+      "source": "RFI",
+      "date": "2026-12-16T23:02:35+00:00"
     },
     {
       "title": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
@@ -170,48 +212,6 @@
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
       "source": "France 24",
       "date": "2026-12-16T21:20:08+00:00"
-    },
-    {
-      "title": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
-      "description": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé cinq ans d'interdiction de gére",
-      "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
-      "source": "France 24",
-      "date": "2026-12-16T21:19:45+00:00"
-    },
-    {
-      "title": "Est-ce l’heure de la réconciliation au Venezuela ?",
-      "description": "Est-ce l’heure de la réconciliation au Venezuela ? Delcy Rodriguez, la présidente par intérim, vient de décider de libérer des centaines de prisonniers dont des ex-militaires et prisonniers politiques. Sous l’œil attentif des Etat-Unis.",
-      "url": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-16T21:00:02+00:00"
-    },
-    {
-      "title": "🔴 Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour de la présidentielle",
-      "description": "",
-      "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
-      "source": "France 24",
-      "date": "2026-12-16T20:40:07+00:00"
-    },
-    {
-      "title": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-      "description": "La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C'est un revers pour la candidate d'extrême droite à la présidentielle, mais il ne remet toutefois pas en cause son pourvoi principal, examiné le 4 mars.",
-      "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-      "source": "RFI",
-      "date": "2026-12-16T20:38:33+00:00"
-    },
-    {
-      "title": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
-      "description": "Volodymyr Zelensky n'a pas été convié au G20 qui s'est tenu aux États-Unis. Alors que Donald Trump soutient que Vladimir Poutine veut faire la paix, Emmanuel Macron a reçu le président ukrainien mercredi 16 décembre.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-16T20:28:24+00:00"
-    },
-    {
-      "title": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures",
-      "description": "Il a pris les armes pour Vladimir Poutine, avant de déserter. Danil Arkhipov est un ancien soldat russe, aujourd’hui réfugié en France. La violence des combats, les morts, les traumatismes… Il raconte, ce mercredi 16 décembre, ce qu’il a vécu sur le front ukrainien, et ce qui l’a poussé à ne plus vouloir se battre.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ca-n-avait-aucun-sens-un-ancien-soldat-russe-deserteur-de-l-armee-de-poutine-temoigne-dans-le-20-heures_8332566.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-16T20:15:46+00:00"
     }
   ]
 }
