@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T00:06:58.050165+00:00",
+  "updated": "2026-12-18T05:43:23.922968+00:00",
   "politique": [
+    {
+      "title": "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+      "description": "Le candidat Nouvelle Energie propose de mettre fin à ces administrations chargées de déployer la politique de santé dans les territoires pour transférer leurs missions aux préfets et aux élus locaux.",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-18T04:49:28+00:00"
+    },
     {
       "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies",
       "description": "A l'attention des usagers exaspérés par ce nouvel incident, le PDG de la SNCF s'est dit \"extrêmement désolé de tout ce qui se passe sur cette ligne qui cumule les problèmes depuis des années\".",
@@ -98,16 +105,58 @@
       "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310291.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo Politique",
       "date": "2026-12-17T16:23:16+00:00"
-    },
-    {
-      "title": "\"Emily in Paris\" : quel impact économique et culturel pour la France ?",
-      "description": "Emily, la plus américaine des Parisiennes, est de retour pour une sixième et dernière saison. Depuis ses débuts en 2020, la série est devenue un succès mondial. Avec ses clichés et ses tenues colorées, Emily a transformé le Ve arrondissement de Paris et boosté le commerce local. La série est aussi devenue un précieux outil de soft power pour la Fra",
-      "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261217-emily-in-paris-quel-impact-%C3%A9conomique-et-culturel-pour-la-france",
-      "source": "France 24 France",
-      "date": "2026-12-17T16:01:43+00:00"
     }
   ],
   "geopolitique": [
+    {
+      "title": "Ukraine: la presse indépendante sous pression face au risque de mobilisation de ses journalistes",
+      "description": "En Ukraine, depuis 2022, le gouvernement s'exprime abondamment auprès des médias étrangers sur tout ce qui touche à la guerre. En ce qui concerne les affaires intérieures, cependant, le dialogue entre les autorités et les médias ukrainiens est plus compliqué. Ces dernières semaines, le média en ligne Ukrainska Pravda, l'un des plus lus du pays, se ",
+      "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-la-presse-ind%C3%A9pendante-sous-pression-face-au-risque-de-mobilisation-de-ses-journalistes",
+      "source": "RFI",
+      "date": "2026-12-18T05:27:49+00:00"
+    },
+    {
+      "title": "Marchés de Noël en Allemagne : la sécurité à tout prix",
+      "description": "Depuis l'attentat de Magdebourg, en décembre 2024, les marchés de Noël allemands renforcent leurs dispositifs de sécurité. Des mesures toujours plus coûteuses pour protéger les visiteurs et préserver cette tradition populaire.",
+      "url": "https://www.franceinfo.fr/monde/europe/marches-de-noel-en-allemagne-la-securite-a-tout-prix_8333874.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-18T05:00:03+00:00"
+    },
+    {
+      "title": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
+      "description": "Les jihadistes du Jnim, liés à al-Qaïda, poursuivent le blocus déclenché le 28 novembre dernier à Tonka, région de Tombouctou, au Mali. Ils posent des explosifs sur les routes pour interdire l'accès de Tonka et attaquent l'armée malienne et ses partenaires russes de l'Africa Corps. L'armée, qui dément officiellement l'existence de ce blocus, multip",
+      "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations",
+      "source": "RFI",
+      "date": "2026-12-18T04:10:35+00:00"
+    },
+    {
+      "title": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
+      "description": "En République démocratique du Congo, selon nos informations, le gouvernement espère organiser une première vague de transferts de combattants des Forces démocratiques de libération du Rwanda (FDLR) vers le site de cantonnement de Kitona, avant la fin janvier 2027. Cette question empoisonne les relations entre Kinshasa et Kigali, les autorités rwand",
+      "url": "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali",
+      "source": "RFI",
+      "date": "2026-12-18T04:05:46+00:00"
+    },
+    {
+      "title": "La Gambie, nouveau point de départ de la migration irrégulière en Afrique de l’Ouest?",
+      "description": "La Gambie est-elle en train de devenir un nouveau point de départ pour les candidats à l'émigration irrégulière en Afrique de l'Ouest ? De plus en plus de jeunes, Gambiens mais aussi ressortissants des pays voisins, tentent de rejoindre l'Europe depuis son territoire. Et même après un retour forcé, certains n'abandonnent pas leur projet migratoire.",
+      "url": "https://www.rfi.fr/fr/afrique/20261218-la-gambie-nouveau-point-de-d%C3%A9part-de-la-migration-irr%C3%A9guli%C3%A8re-en-afrique-de-l-ouest",
+      "source": "RFI",
+      "date": "2026-12-18T04:02:51+00:00"
+    },
+    {
+      "title": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+      "description": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la commun",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
+      "source": "France 24",
+      "date": "2026-12-18T03:16:21+00:00"
+    },
+    {
+      "title": "Australie: après l’attentat de Sydney, l’enquête pointe un raté dans l’octroi d’un permis de port d’armes",
+      "description": "La commission d'enquête australienne a mis en cause un raté de la police locale qui avait octroyé un port d'armes à l'un des deux auteurs de l'attentat antisémite qui avait fait 16 morts près de Sydney en 2025, appelant à mieux protéger les institutions juives.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-australie-apr%C3%A8s-l-attentat-de-sydney-l-enqu%C3%AAte-pointe-un-rat%C3%A9-dans-l-octroi-d-un-permis-de-port-d-armes",
+      "source": "RFI",
+      "date": "2026-12-18T02:21:03+00:00"
+    },
     {
       "title": "Cuba : des dirigeants du régime communiste ont demandé l'aide des États-Unis pour fuir",
       "description": "Un responsable américain a affirmé jeudi à l'AFP que plusieurs membres du gouvernement cubain avaient demandé de l'aide des États-Unis pour quitter l'île, alors que grandit la menace d'une intervention américaine contre La Havane. Si Donald Trump a tempéré ces rumeurs d'un potentiel renversement du régime communiste, il a affirmé que le pays était ",
@@ -137,16 +186,16 @@
       "date": "2026-12-17T23:05:36+00:00"
     },
     {
-      "title": "Cameroun: à Eseka, la construction d'un mausolée en l'honneur du leader indépendantiste Ruben Um Nyobe",
-      "description": "Dans la nuit du 18 au 19 décembre 1956, il y a tout juste 70 ans, a lieu une insurrection dans le département de la Sanaga-Maritime, où les populations prennent fait et cause pour le parti L’Union des populations du Cameroun, UPC, favorable à l’indépendance du Cameroun sous tutelle de la France. Ruben Um Nyobe, l’une des figures marquantes de cette",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261217-cameroun-%C3%A0-eseka-la-construction-d-un-mausol%C3%A9e-en-l-honneur-du-leader-ind%C3%A9pendantiste-ruben-um-nyobe",
+      "title": "Dans le nord de la France, les femmes exilées sont de plus en plus nombreuses",
+      "description": "En France, en 2026, les femmes ont été de plus en plus nombreuses à vouloir rejoindre l'Angleterre en traversant la Manche. D'après les associations qui les accompagnent au quotidien, elles représentaient 45 % des personnes exilées sur cette fin d'année, contre 10 % à la même période en 2024. Mineures non accompagnées mais aussi mères de famille, l",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261217-dans-le-nord-de-la-france-les-femmes-exil%C3%A9es-sont-de-plus-en-plus-nombreuses",
       "source": "RFI",
       "date": "2026-12-17T23:03:36+00:00"
     },
     {
-      "title": "Dans le nord de la France, les femmes exilées sont de plus en plus nombreuses",
-      "description": "En France, en 2026, les femmes ont été de plus en plus nombreuses à vouloir rejoindre l'Angleterre en traversant la Manche. D'après les associations qui les accompagnent au quotidien, elles représentaient 45 % des personnes exilées sur cette fin d'année, contre 10 % à la même période en 2024. Mineures non accompagnées mais aussi mères de famille, l",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261217-dans-le-nord-de-la-france-les-femmes-exil%C3%A9es-sont-de-plus-en-plus-nombreuses",
+      "title": "Cameroun: à Eseka, la construction d'un mausolée en l'honneur du leader indépendantiste Ruben Um Nyobe",
+      "description": "Dans la nuit du 18 au 19 décembre 1956, il y a tout juste 70 ans, a lieu une insurrection dans le département de la Sanaga-Maritime, où les populations prennent fait et cause pour le parti L’Union des populations du Cameroun, UPC, favorable à l’indépendance du Cameroun sous tutelle de la France. Ruben Um Nyobe, l’une des figures marquantes de cette",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261217-cameroun-%C3%A0-eseka-la-construction-d-un-mausol%C3%A9e-en-l-honneur-du-leader-ind%C3%A9pendantiste-ruben-um-nyobe",
       "source": "RFI",
       "date": "2026-12-17T23:03:36+00:00"
     },
@@ -163,55 +212,6 @@
       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261217-quelle-ambition-politique-pour-la-culture-50-ans-apr%C3%A8s-la-mort-d-andr%C3%A9-malraux",
       "source": "RFI",
       "date": "2026-12-17T23:01:36+00:00"
-    },
-    {
-      "title": "Ce serait \"super\" : Donald Trump enthousiaste à l'idée d'un ticket Vance-Rubio pour 2028",
-      "description": "Le président américain Donald Trump a accueilli jeudi favorablement l'idée d'une candidature commune de son vice-président J.D. Vance et de son chef de la diplomatie Marco Rubio à la présidentielle 2028. Il n'a cependant pas précisé qui il préférerait voir candidat à la présidence et qui à la vice-présidence.",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-etats-unis-donald-trump-presidentielle-2028-ticket-vance-rubio",
-      "source": "France 24",
-      "date": "2026-12-17T22:47:03+00:00"
-    },
-    {
-      "title": "Le parquet européen perquisitionne le siège du parti d'extrême droite Vox, en pleines négociations pour former un gouvernement en Espagne",
-      "description": "L'enquête européenne porte sur des soupçons de \"fraude au détriment du budget général de l'Union européenne, un détournement de fonds publics et des faits de faux\".",
-      "url": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-17T22:44:32+00:00"
-    },
-    {
-      "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
-      "description": "Lors de cet appel téléphonique, le dirigeant israélien \"a dit souhaiter poursuivre le développement des relations entre Israël et l'Ukraine et promouvoir la coopération entre les deux pays\", selon un communiqué de son cabinet.",
-      "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-17T22:44:12+00:00"
-    },
-    {
-      "title": "Nvidia: le secrétaire au Commerce Howard Lutnick renvoie les responsabilités à d'autres, les sénateurs furieux",
-      "description": "Le secrétaire au Commerce Howard Lutnick a renvoyé jeudi 17 décembre à Nvidia ainsi qu'à d'autres membres de son gouvernement les responsabilités du contrôle des exportations de puces vers la Chine, au cœur d'un scandale. Une posture fustigée par plusieurs élus. Une audition qui aura duré plus de trois heures.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-nvidia-le-secr%C3%A9taire-au-commerce-howard-lutnick-renvoie-les-responsabilit%C3%A9s-%C3%A0-d-autres-les-s%C3%A9nateurs-furieux",
-      "source": "RFI",
-      "date": "2026-12-17T22:36:48+00:00"
-    },
-    {
-      "title": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
-      "description": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque de dialogue avec les autorités et l'absence de perspectives pour la situation économique du pays. Une démonstra",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
-      "source": "France 24",
-      "date": "2026-12-17T21:45:24+00:00"
-    },
-    {
-      "title": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
-      "description": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Satan 2\". C’est en réalité une intox qui utilise des clichés générés par intelligence artificielle et joue sur la ",
-      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
-      "source": "France 24",
-      "date": "2026-12-17T21:44:25+00:00"
-    },
-    {
-      "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
-      "description": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi dénoncé comme « hyperbolique » la peine requise la veille par le parquet.",
-      "url": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire",
-      "source": "RFI",
-      "date": "2026-12-17T21:35:44+00:00"
     }
   ]
 }
