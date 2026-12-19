@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:38:02.964036+00:00",
+  "updated": "2026-12-19T22:42:29.473159+00:00",
   "politique": [
     {
       "title": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
@@ -65,11 +65,18 @@
       "date": "2026-12-19T07:02:41+00:00"
     },
     {
-      "title": "Manifestations en direct : 73 000 personnes mobilisées, des tensions persistantes dans plusieurs villes de France",
-      "description": "73 000 personnes se sont mobilisées sur tout le territoire, dont 5 500 à Paris. En fin d'après-midi, des tensions persistent dans plusieurs grandes villes entre des cortèges sauvages et les forces de l'ordre. Suivez notre direct.",
+      "title": "Mobilisation du 19 décembre : 73 000 manifestants, des tensions dans plusieurs villes de France",
+      "description": "73 000 personnes se sont mobilisées samedi sur tout le territoire, dont 5 500 à Paris. En fin d'après-midi, des tensions persistaient dans plusieurs grandes villes entre des cortèges sauvages et les forces de l'ordre. Le ministère de l'Intérieur a annoncé avoir procédé à 662 interpellations. Retrouvez le fil de la journée du 19 décembre.",
       "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
       "source": "France 24 France",
       "date": "2026-12-19T06:57:53+00:00"
+    },
+    {
+      "title": "Manifestations en France : une mobilisation contenue par un important dispositif policier",
+      "description": "La mobilisation contre la vie chère a rassemblé 73 000 manifestants samedi en France, selon le ministère de l’Intérieur. Malgré une affluence en baisse par rapport aux précédentes grandes journées de contestation, des tensions ont éclaté dans plusieurs villes, où un important dispositif policier avait été déployé. Au total, 662 personnes ont été in",
+      "url": "https://www.france24.com/fr/france/20261218-manifestations-en-france-une-mobilisation-contenue-par-un-important-dispositif-policier",
+      "source": "France 24 France",
+      "date": "2026-12-18T23:55:46+00:00"
     },
     {
       "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
@@ -98,16 +105,72 @@
       "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
       "source": "France 24 France",
       "date": "2026-12-18T20:32:07+00:00"
-    },
-    {
-      "title": "REPLAY. \"Sébastien Lecornu, moine-soldat ou tonton flingueur ?\" : regardez le documentaire de franceinfo consacré à la stratégie de communication du Premier ministre",
-      "description": "Un documentaire de Franceinfo canal 16, diffusé ce vendredi à 20h30, dresse le portrait d'un Premier ministre discret, mais déterminé.",
-      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-18T20:14:40+00:00"
     }
   ],
   "geopolitique": [
+    {
+      "title": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
+      "description": "Donald Trump prédit des événements spectaculaires à venir à Cuba. Depuis plusieurs mois, les États-Unis appliquent un quasi blocus pétrolier, assorti de sanctions financières sur les dirigeants du pays. Le régime et la population sont aujourd’hui à bout de souffle.",
+      "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T21:35:52+00:00"
+    },
+    {
+      "title": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
+      "description": "Après plus de deux semaines d'affrontements dans la commune de Carrefour, en Haïti, le chef des Affaires humanitaires de l'ONU a appelé vendredi 18 décembre 2026 à l'ouverture d'un « accès humanitaire sûr, rapide et sans entrave » pour porter assistance aux habitants de cette commune de 500 000 habitants située en périphérie de Port-au-Prince, où l",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
+      "source": "RFI",
+      "date": "2026-12-19T21:34:34+00:00"
+    },
+    {
+      "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
+      "description": "Par la voix de son président, la Roumanie accuse Moscou d'être responsable de plusieurs attaques de drones contre trois navires marchands en mer Noire. Nicusor Dan affirme, en réponse, être en lien direct avec l'OTAN.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T21:32:38+00:00"
+    },
+    {
+      "title": "Le mandat de la Monusco prolongé d’un an",
+      "description": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+      "source": "France 24",
+      "date": "2026-12-19T21:30:34+00:00"
+    },
+    {
+      "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+      "description": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont été marquées par des violences contre la minorité arabe.",
+      "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+      "source": "France 24",
+      "date": "2026-12-19T21:25:11+00:00"
+    },
+    {
+      "title": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
+      "description": "Des dizaines de milliards de dollars sont envoyés chaque année par les migrants vers les pays africains. Présentées comme le sixième continent de l'Afrique, les diasporas sont régulièrement désignées comme un moteur de développement économique. Mais leur potentiel est-il surestimé ? Pourquoi les transferts financiers ne se traduisent-ils pas davant",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
+      "source": "France 24",
+      "date": "2026-12-19T21:24:02+00:00"
+    },
+    {
+      "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+      "description": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement; une situation encore aggravée par le froid, la pluie",
+      "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-19T20:53:22+00:00"
+    },
+    {
+      "title": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+      "description": "Au sommaire de l'émissionio : Donald Trump offre une tribune à Vladimir Poutine au G20 tandis que Zelensky, qui n'était pas invité, rejoint les Européens à Bruxelles ; en France, le Rassemblement National s'invite de force à l'hommage rendu à Ginette Kolinka, malgré l'opposition de la famille de la défunte ; en Israël, le gouvernement de Gadi Eisen",
+      "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+      "source": "France 24",
+      "date": "2026-12-19T20:40:37+00:00"
+    },
+    {
+      "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+      "description": "Le Fonds monétaire international desserre les cordons de la bourse pour la République démocratique du Congo. Son conseil d’administration a validé vendredi 18 décembre 2026 près de 755 millions de dollars de nouveaux décaissements, après l’examen de deux programmes économiques. Un soutien financier majeur pour Kinshasa, mis sous pression par la gue",
+      "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+      "source": "RFI",
+      "date": "2026-12-19T19:34:05+00:00"
+    },
     {
       "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
       "description": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à établir les responsabilités en ouvrant une \"enquête impartiale et indépendante.\"",
@@ -149,69 +212,6 @@
       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
       "source": "RFI",
       "date": "2026-12-19T17:42:07+00:00"
-    },
-    {
-      "title": "France: magasin emblématique de Paris, le BHV Marais se dirige vers une liquidation judiciaire",
-      "description": "Après 170 ans d'existence, le BHV, emblématique grand magasin parisien, s'apprête à être placé en liquidation judiciaire faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie. Une disparition prochaine actée vendredi 18 décembre 2026 par la direction.",
-      "url": "https://www.rfi.fr/fr/france/20261219-france-magasin-embl%C3%A9matique-de-paris-le-bhv-marais-va-%C3%AAtre-plac%C3%A9-en-liquidation-judiciaire",
-      "source": "RFI",
-      "date": "2026-12-19T17:24:16+00:00"
-    },
-    {
-      "title": "EN IMAGES. \"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
-      "description": "Le phénomène météorologique a fait au moins 11 morts dans le pays sud-américain.",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-19T17:15:49+00:00"
-    },
-    {
-      "title": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
-      "description": "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026. Alors que la rencontre, comptant pour la 3e journée de la phase de groupes de la Coupe de la CAF, n'avait pas été interrompue, Chaâl a réclamé l'intervention des secour",
-      "url": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
-      "source": "RFI",
-      "date": "2026-12-19T16:58:08+00:00"
-    },
-    {
-      "title": "En Cisjordanie, les opérations israéliennes se poursuivent après une alerte sécuritaire",
-      "description": "Une alerte des services israéliens sur la possibilité d’une attaque de grande ampleur a entraîné un renforcement des opérations en Cisjordanie. Plusieurs villes ont été encerclées, des routes fermées et des points de passage bloqués, tandis que les contrôles se sont multipliés. Les forces israéliennes ont commencé à se retirer de certaines zones, m",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-en-cisjordanie-les-op%C3%A9rations-isra%C3%A9liennes-se-poursuivent-apr%C3%A8s-une-alerte-s%C3%A9curitaire",
-      "source": "France 24",
-      "date": "2026-12-19T16:53:58+00:00"
-    },
-    {
-      "title": "À Paris, des cortèges sauvages malgré les interdictions",
-      "description": "Au canal Saint-Martin, la tension est montée en marge de la mobilisation du 19 décembre. Des groupes ont formé des barricades avec du mobilier urbain, tandis que des cortèges non autorisés se sont constitués malgré les interdictions et que des gaz lacrymogènes ont été tirés. Les commerçants du quartier disent comprendre certaines revendications, ma",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-%C3%A0-paris-des-cort%C3%A8ges-sauvages-malgr%C3%A9-les-interdictions",
-      "source": "France 24",
-      "date": "2026-12-19T16:50:44+00:00"
-    },
-    {
-      "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
-      "description": "Une dépression causera d'importantes précipitations sur une large partie de l'Hexagone ce week-end, tandis que le Portugal a émis une alerte rouge pour mer agitée, les vagues pouvant y atteindre 18 mètres samedi.",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-19T15:42:07+00:00"
-    },
-    {
-      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
-      "description": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier ministre israélien a exclu tout retrait de l’enclave dans un avenir proche. Le Hamas accuse de son côté Israël de ne",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
-      "source": "France 24",
-      "date": "2026-12-19T15:39:09+00:00"
-    },
-    {
-      "title": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
-      "description": "Le Nigeria a connu deux pannes majeures de son réseau électrique en l’espace de 24 heures, provoquant d’importantes coupures dans le pays. Une situation particulièrement pénalisante pour les habitants et les entreprises. Récit de Laurent Berstecher.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
-      "source": "France 24",
-      "date": "2026-12-19T15:36:09+00:00"
-    },
-    {
-      "title": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
-      "description": "Trois ans après son accession à la présidence du PDCI-RDA, Tidjane Thiam voit son élection annulée par le tribunal de première instance d’Abidjan-Plateau. Cette nouvelle bataille judiciaire relance les interrogations sur son avenir politique et sur celui du parti fondé par Félix Houphouët-Boigny. Les précisions de M’ma Camara.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
-      "source": "France 24",
-      "date": "2026-12-19T15:34:47+00:00"
     }
   ]
 }
