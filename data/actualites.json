@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:46:57.251168+00:00",
+  "updated": "2026-12-19T05:52:35.711290+00:00",
   "politique": [
     {
       "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
@@ -109,6 +109,13 @@
   ],
   "geopolitique": [
     {
+      "title": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
+      "description": "En Côte d’Ivoire, nouveau revers judiciaire pour Tidjane Thiam : le tribunal d’Abidjan-Plateau a annulé sa réélection à la tête du PDCI-RDA, plongeant le plus ancien parti politique ivoirien dans l’incertitude. Au Nigeria, deux effondrements du réseau électrique national en deux jours ont plongé une grande partie du pays dans le noir. Le gestionnai",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
+      "source": "France 24",
+      "date": "2026-12-18T23:56:02+00:00"
+    },
+    {
       "title": "L'année bilan du transport de marchandises",
       "description": "Qui dit fin décembre dit bilan de l'année ! Le transport n'y échappe pas. 2026 aura été marquée par le blocage de routes, la guerre au Proche-Orient et les difficultés dans le détroit d'Ormuz et la mer Rouge. On peut aussi citer la guerre en Ukraine qui continue de bouleverser l'acheminement de matériaux et de marchandises dans le monde. Mais vous ",
       "url": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises",
@@ -152,10 +159,17 @@
     },
     {
       "title": "Brisure, le grand fracas de Gérard Garouste a la galerie Templon à Paris",
-      "description": "À 80 ans, Gérard Garouste investit la galerie Templon avec Brisure, un ensemble de peintures, dessins et sculptures réalisés ces quatre dernières années. Son œuvre brouille les frontières entre récit et image, langage et vision, visible et invisible. Il ose tout, et l'on en redemande.",
+      "description": "À 80 ans, Gérard Garouste investit la galerie Templon avec Brisure, un ensemble de peintures, dessins et sculptures réalisés ces quatre dernières années. Son œuvre brouille les frontières entre récit et image, visible et invisible. Il ose tout, et l'on en redemande.",
       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261218-brisure-le-grand-fracas-de-g%C3%A9rard-garouste-a-la-galerie-templon-%C3%A0-paris",
       "source": "RFI",
       "date": "2026-12-18T23:01:35+00:00"
+    },
+    {
+      "title": "La présidentielle va-t-elle gâcher les fêtes de fin d'année?",
+      "description": "Comment préserver une bonne ambiance lors du repas du réveillon alors que nous sommes à 4 mois du premier tour de la présidentielle en France ? La fête risque-t-elle d'être gâchée? On en parle avec notre invité, le sociologue Jean Viard.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-18T22:51:14+00:00"
     },
     {
       "title": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
@@ -165,11 +179,25 @@
       "date": "2026-12-18T22:51:01+00:00"
     },
     {
+      "title": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
+      "description": "Ils sont deux figures incontournables de l’humour africain. Le Nigérien Mamane et l’Ivoirien Michel Gohou se retrouvent le 9 janvier 2027 à Lomé, au Togo, pour la deuxième édition du spectacle « Bonne Année ». Un rendez-vous panafricain qui conjugue humour et solidarité, avec une ambition : améliorer l’accès à l’oxygène médical pour les enfants dan",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
+      "source": "France 24",
+      "date": "2026-12-18T22:30:20+00:00"
+    },
+    {
       "title": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa",
       "description": "Une embarcation de migrants partie de Libye a été projetée sur l'île italienne de Lampedusa dans la nuit du jeudi 17 au vendredi 18 décembre. Parmi les 49 passagers, 15 ont perdu la vie.",
       "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
       "date": "2026-12-18T22:26:20+00:00"
+    },
+    {
+      "title": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
+      "description": "Noël approche, et n'échappe pas à la désormais traditionnelle vague de fausses informations. Des publications virales affirment que les traditions de Noël seraient menacées, voire effacées en Occident. Entre photos sorties de leur contexte, vidéos générées par intelligence artificielle et citations détournées, la rédaction d’Info/Intox debunke ces ",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-18T22:12:23+00:00"
     },
     {
       "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
@@ -184,34 +212,6 @@
       "url": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
       "date": "2026-12-18T22:00:02+00:00"
-    },
-    {
-      "title": "Au moins 15 migrants, tous des femmes et enfants, morts dans un naufrage à Lampedusa",
-      "description": "Quinze migrants ⁠d'origine africaine, sept jeunes ​enfants et huit femmes, ont trouvé la mort dans un naufrage survenu dans ​la nuit de jeudi à vendredi 18 décembre au large de l'île italienne de Lampedusa, ont annoncé les autorités. Trente-deux personnes ont été secourues.",
-      "url": "https://www.rfi.fr/fr/europe/20261218-au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-%C3%A0-lampedusa",
-      "source": "RFI",
-      "date": "2026-12-18T21:54:46+00:00"
-    },
-    {
-      "title": "Atterrissage à haut risque au Groenland pour l’A400M français",
-      "description": "L’armée française assume le fait de se préparer à toute éventualité en multipliant les opérations. Exemple avec ce nouvel atterrissage de l’A400M au Groenland, dans le cadre d’une mission de coopération avec les forces danoises.",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-18T21:42:20+00:00"
-    },
-    {
-      "title": "Bilan de l'année 2026 au Café des Sports",
-      "description": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe d'Afrique des nations (CAN) inoubliable, une Coupe du monde hors normes, le doublé européen du PSG et le grand retour d",
-      "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
-      "source": "France 24",
-      "date": "2026-12-18T21:30:23+00:00"
-    },
-    {
-      "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
-      "description": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été déposées vendredi contre le ministère et le ministre de la Justice en personne, Todd Blanche.",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
-      "source": "France 24",
-      "date": "2026-12-18T21:23:30+00:00"
     }
   ]
 }
