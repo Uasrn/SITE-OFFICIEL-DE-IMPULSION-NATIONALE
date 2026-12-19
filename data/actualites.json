@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T11:22:12.041137+00:00",
+  "updated": "2026-12-19T15:58:56.752612+00:00",
   "politique": [
+    {
+      "title": "Patrimoine d’Emmanuel Macron : combien possède et gagne le chef de l'État ?",
+      "description": "À quoi ressemble le patrimoine du président de la République ? Sa déclaration a été publiée au Journal officiel ce samedi 19 décembre. Ses revenus annuels, ses placements financiers et ses biens immobiliers y sont dévoilés.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-patrimoine-d-emmanuel-macron-devoile-combien-possede-et-gagne-le-chef-de-l-etat_8336550.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-19T15:45:57+00:00"
+    },
     {
       "title": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
       "description": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, candidat à l'élection présidentielle de 2027, était l'invitée politique de franceinfo ce samedi 19 décembre 2026 à 7h40. Interrogée sur les ambitions présidentielles de David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge \"extrêmement",
@@ -37,8 +44,8 @@
       "date": "2026-12-19T07:02:41+00:00"
     },
     {
-      "title": "Manifestations en direct : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien autorisé",
-      "description": "À l'instar de la coordination des Gilets jaunes, la CGT a fait savoir samedi qu'elle \"n'appelait pas\" a rejoindre le rassemblement statique Cours de Vincennes, le seul autorisé par la préfecture de police de Paris. Pour l'acte 10 de la mobilisation contre la vie chère, les autorités craignent un \"désordre\" semblable au 17 octobre et ont déployé un ",
+      "title": "Manifestations en direct : des contrôles de police massifs, mobilisation en baisse à la mi-journée",
+      "description": "Malgré une participation en baisse, la nouvelle journée de mobilisation contre la vie chère a donné lieu à des tensions dans plusieurs villes de France, où des policiers ont fait usage de gaz lacrymogènes et de coups de matraques.",
       "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
       "source": "France 24 France",
       "date": "2026-12-19T06:57:53+00:00"
@@ -98,120 +105,113 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
       "source": "France 24 France",
       "date": "2026-12-18T16:49:25+00:00"
-    },
-    {
-      "title": "Hôpitaux publics : le Sénat vote la gratuité des parkings, mais pas pour tous les usagers",
-      "description": "Le Sénat a adopté jeudi une proposition de loi visant à rendre gratuits les parkings des hôpitaux publics pour certains patients et leurs accompagnants. Les sénateurs ont toutefois écarté la gratuité de deux heures pour les visiteurs, privilégiant un plafonnement des tarifs.",
-      "url": "https://www.franceinfo.fr/sante/hopitaux-publics-le-senat-vote-la-gratuite-des-parkings-mais-pas-pour-tous-les-usagers_8335149.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-18T16:46:59+00:00"
     }
   ],
   "geopolitique": [
     {
-      "title": "Mobilisation du 19 décembre : la CGT n’appelle pas à rejoindre le cortège parisien",
-      "description": "Alors que près de 1 500 actions sont annoncées en France pour la mobilisation du 19 décembre, la CGT affirme ne pas appeler à rejoindre le rassemblement prévu à Paris entre République et Nation. Le syndicat dénonce un dispositif susceptible de créer un \"effet de nasse\", avec des manifestants autorisés à entrer dans le périmètre mais plus difficilem",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-la-cgt-n-appelle-pas-%C3%A0-rejoindre-le-cort%C3%A8ge-parisien",
-      "source": "France 24",
-      "date": "2026-12-19T11:18:21+00:00"
-    },
-    {
-      "title": "Haïti : trois militaires salvadoriens tués dans une offensive contre les gangs",
-      "description": "En Haïti, l’armée salvadorienne poursuit ses opérations contre les gangs armés dans la commune de Carrefour, près de Port-au-Prince. Trois soldats salvadoriens ont été tués en début de semaine dans les affrontements, qui piègent également de nombreux civils. Selon l’ONU, des dizaines de milliers de personnes ont été contraintes de fuir face aux vio",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-ha%C3%AFti-trois-militaires-salvadoriens-tu%C3%A9s-dans-une-offensive-contre-les-gangs",
-      "source": "France 24",
-      "date": "2026-12-19T11:14:03+00:00"
-    },
-    {
-      "title": "Dans les universités françaises, les examens perturbés par les blocus",
-      "description": "Après trois mois de mobilisation, le mouvement étudiant semble s’essouffler, mais plusieurs campus restent encore bloqués à l’approche des examens. La tenue des partiels cristallise les tensions entre ceux qui veulent poursuivre la contestation et les étudiants qui souhaitent reprendre les cours normalement. Reportage France 2.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-dans-les-universit%C3%A9s-fran%C3%A7aises-les-examens-perturb%C3%A9s-par-les-blocus",
-      "source": "France 24",
-      "date": "2026-12-19T11:12:37+00:00"
-    },
-    {
-      "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-      "description": "Un nouveau modèle d'intelligence artificielle a permis de révéler 182 documents saisis par le FBI en 2019 sur l'île de Jeffrey Epstein, qui étaient restés inexploitables jusqu'à présent.",
-      "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
+      "description": "Une dépression causera d'importantes précipitations sur une large partie de l'Hexagone ce week-end, tandis que le Portugal a émis une alerte rouge pour mer agitée, les vagues pouvant y atteindre 18 mètres samedi.",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-19T11:08:29+00:00"
+      "date": "2026-12-19T15:42:07+00:00"
     },
     {
-      "title": "Dix ans après l'attentat contre un marché de Noël à Berlin, Friedrich Merz rend hommage aux victimes",
-      "description": "\"Les marchés de Noël font partie de notre culture. Nous faisons tout pour qu'ils restent sûrs\", a promis le chancelier.",
-      "url": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+      "description": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier ministre israélien a exclu tout retrait de l’enclave dans un avenir proche. Le Hamas accuse de son côté Israël de ne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
+      "source": "France 24",
+      "date": "2026-12-19T15:39:09+00:00"
+    },
+    {
+      "title": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
+      "description": "Le Nigeria a connu deux pannes majeures de son réseau électrique en l’espace de 24 heures, provoquant d’importantes coupures dans le pays. Une situation particulièrement pénalisante pour les habitants et les entreprises. Récit de Laurent Berstecher.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
+      "source": "France 24",
+      "date": "2026-12-19T15:36:09+00:00"
+    },
+    {
+      "title": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
+      "description": "Trois ans après son accession à la présidence du PDCI-RDA, Tidjane Thiam voit son élection annulée par le tribunal de première instance d’Abidjan-Plateau. Cette nouvelle bataille judiciaire relance les interrogations sur son avenir politique et sur celui du parti fondé par Félix Houphouët-Boigny. Les précisions de M’ma Camara.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-19T15:34:47+00:00"
+    },
+    {
+      "title": "Les raisons du succès des téléfilms de Noël",
+      "description": "C'est peut-être votre rituel chaque hiver : regarder un téléfilm de Noël avec un plaid et du chocolat chaud. Mais pourquoi ces productions, aussi mielleuses et répétitives soient-elles, nous plaisent-elles tant ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
+      "source": "France 24",
+      "date": "2026-12-19T15:22:28+00:00"
+    },
+    {
+      "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "description": "Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver.",
+      "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-19T11:05:29+00:00"
+      "date": "2026-12-19T15:18:05+00:00"
     },
     {
-      "title": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
-      "description": "À Gaza, l’arrivée de l’hiver rend encore plus difficiles les conditions de vie de milliers de Palestiniens déplacés et installés sous des tentes. Les récentes inondations ont aggravé une situation déjà marquée par les pénuries de nourriture et de médicaments, tandis que les maladies, notamment respiratoires, se multiplient. Pour témoigner de la sit",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire",
-      "source": "France 24",
-      "date": "2026-12-19T10:57:30+00:00"
-    },
-    {
-      "title": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
-      "description": "Retour sur les principales actualités qui ont marqué la semaine dans \"Une semaine dans le monde\". Pour analyser les grands dossiers internationaux, l’émission reçoit Patricia Allémonière, grand reporter spécialiste des questions internationales, Zyad Limam, directeur du mensuel Afrique Magazine, Fabrice Rousselot, journaliste spécialiste des questi",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
-      "source": "France 24",
-      "date": "2026-12-19T10:48:08+00:00"
-    },
-    {
-      "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
-      "description": "En pleins préparatifs de l'arrestation du chef de l'Etat vénézuélien, Gannon Van Dyke avait effectué des paris sur la plateforme de prédictions Polymarket.",
-      "url": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-19T10:42:38+00:00"
-    },
-    {
-      "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
-      "description": "Il y a 80 ans, alors que la France se relève à peine de la Seconde Guerre mondiale, éclate la guerre d'Indochine qui va durer huit ans et s'achever sur une cuisante défaite militaire française. Malgré une supériorité matérielle initiale, l'armée française va s'enliser dans un conflit colonial long et coûteux. Aujourd'hui, la mémoire de cet évènemen",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
-      "source": "France 24",
-      "date": "2026-12-19T10:35:20+00:00"
-    },
-    {
-      "title": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
-      "description": "Malgré un changement de ton du nouveau gouvernement de Gadi Eisenkot, l'armée israélienne poursuit ses frappes dans l'enclave palestinienne.",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-19T10:27:15+00:00"
-    },
-    {
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "description": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
-      "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
-      "source": "France 24",
-      "date": "2026-12-19T10:26:28+00:00"
-    },
-    {
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "description": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
-      "source": "France 24",
-      "date": "2026-12-19T10:26:00+00:00"
-    },
-    {
-      "title": "États-Unis: un militaire du commando ayant capturé Maduro reconnu coupable d'avoir parié sur sa chute",
-      "description": "Sergent-chef à l'époque des faits, le militaire américain Gannon Van Dyke a pris part à l'enlèvement du chef d'État vénézuélien en janvier 2026. Or, durant les préparatifs de l'opération, celui-ci avait parié en ligne sur la chute du dictateur, obtenant ainsi des gains conséquents. L'homme a été reconnu coupable de fraude vendredi 18 décembre et co",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute",
+      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+      "description": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « absolument aucun doute » sur la responsabilité de Moscou. L'Union européenne et la France ont dénoncé une nouv",
+      "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
       "source": "RFI",
-      "date": "2026-12-19T10:21:38+00:00"
+      "date": "2026-12-19T15:10:04+00:00"
     },
     {
-      "title": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
-      "description": "Luigi Mangione a été condamné vendredi à 35 ans de prison par un tribunal fédéral de New York pour le meurtre de Brian Thompson, directeur général d’UnitedHealthcare. Âgé de 28 ans, il est devenu une figure controversée aux États-Unis, certains de ses soutiens le présentant comme un symbole de la colère contre le système d’assurance santé. Il doit ",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
-      "source": "France 24",
-      "date": "2026-12-19T10:20:58+00:00"
+      "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+      "description": "Emmanuel Macron et le président du Conseil européen, Antonio Costa, ont condamné les frappes ayant touché trois bateaux près de la frontière ukrainienne, attribuées à la Russie par Bucarest.",
+      "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T14:46:43+00:00"
     },
     {
-      "title": "Mobilisation du 19 décembre : qui se cache derrière les appels aux blocages ?",
-      "description": "La journée du 19 décembre est placée sous haute surveillance après des appels à la mobilisation massivement relayés sur les réseaux sociaux. Des cibles précises circulent dans certaines messageries cryptées, parfois organisées par ville et par secteur. Sujet France 2.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-qui-se-cache-derri%C3%A8re-les-appels-aux-blocages",
+      "title": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+      "description": "Après des attaques de drones contre trois navires marchands près des côtes roumaines en mer Noire, le président roumain, Nicusor Sur, a accusé la Russie d'être responsable des frappes, samedi matin, lors d'une conférence de presse. L'Union européenne \"condamne fermement\" ces incidents, qui constituent une \"grave menace\" pour la sécurité maritime.",
+      "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
       "source": "France 24",
-      "date": "2026-12-19T10:16:14+00:00"
+      "date": "2026-12-19T14:43:55+00:00"
+    },
+    {
+      "title": "Struffoli, mostaccioli… Voyage gourmand à Naples pour Noël",
+      "description": "Le journal de 13 Heures vous emmène à Naples, où Noël se déguste à tous les coins de rue. Que diriez-vous de vous laisser tenter par les struffoli ou encore les mostaccioli ? Le point commun entre ces deux pâtisseries ? La gourmandise et la générosité.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/struffoli-mostaccioli-voyage-gourmand-a-naples-pour-noel_8336574.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T14:41:46+00:00"
+    },
+    {
+      "title": "Mobilisation du 19 décembre : à Paris, des centaines de manifestants dans un périmètre encadré",
+      "description": "Alors que les manifestations sont interdites dans plusieurs centres-villes, quelques centaines de personnes se sont rassemblées cours de Vincennes, à Paris, dans un périmètre de sécurité strictement encadré par les forces de l’ordre. Étudiants et manifestants dénoncent notamment la vie chère, les difficultés d’accès au logement, le niveau des bours",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9",
+      "source": "France 24",
+      "date": "2026-12-19T14:32:59+00:00"
+    },
+    {
+      "title": "Le musée Guggenheim de New York réduit ses effectifs après l'ouverture de celui d'Abou Dhabi",
+      "description": "L'institution new-yorkaise peine à se remettre des conséquences de la pandémie de Covid-19.",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/le-musee-guggenheim-de-new-york-reduit-ses-effectifs-apres-l-ouverture-de-celui-d-abou-dhabi_8336565.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T14:23:54+00:00"
+    },
+    {
+      "title": "Cisjordanie : routes fermées et contrôles renforcés sur fond d’opérations israéliennes",
+      "description": "Les restrictions de circulation se renforcent en Cisjordanie, où plusieurs routes sont fermées et les contrôles se multiplient alors que des opérations israéliennes se poursuivent dans plusieurs localités. Ces mesures interviennent dans un contexte de fortes tensions et de crainte d’une attaque de grande ampleur. Que sait-on de ces opérations et du",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-cisjordanie-routes-ferm%C3%A9es-et-contr%C3%B4les-renforc%C3%A9s-sur-fond-d-op%C3%A9rations-isra%C3%A9liennes",
+      "source": "France 24",
+      "date": "2026-12-19T14:19:07+00:00"
+    },
+    {
+      "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts",
+      "description": "Un canot pneumatique a chaviré vendredi près de l'île italienne située au sud de la Sicile, non loin des côtes libyennes.",
+      "url": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-19T14:13:19+00:00"
+    },
+    {
+      "title": "Présidentielle 2027 : une bataille encore très ouverte pour l’Élysée",
+      "description": "À l’approche de la présidentielle de 2027, les intentions de vote restent encore très mouvantes et la campagne pourrait profondément rebattre les cartes. Stéphane Zumsteeg, directeur du département Politique et Opinion d’Ipsos BVA, analyse les rapports de force actuels et les intentions de vote au premier tour à travers les résultats des sondages r",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-19T14:12:12+00:00"
     }
   ]
 }
