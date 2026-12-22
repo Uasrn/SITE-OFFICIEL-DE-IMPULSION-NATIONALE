@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:23:43.902133+00:00",
+  "updated": "2026-12-22T04:02:02.992757+00:00",
   "politique": [
     {
       "title": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
@@ -109,6 +109,41 @@
   ],
   "geopolitique": [
     {
+      "title": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+      "description": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. L'armée koweïtienne a signalé tôt mardi une attaque de missiles et de d",
+      "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+      "source": "France 24",
+      "date": "2026-12-22T03:15:42+00:00"
+    },
+    {
+      "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+      "description": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays très endetté.",
+      "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+      "source": "RFI",
+      "date": "2026-12-22T02:20:04+00:00"
+    },
+    {
+      "title": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
+      "description": "Lors de la réunion plénière annuelle du parti au pouvoir, clôturée lundi à Pyongyang, le dirigeant nord-coréen Kim Jong-un a réaffirmé que le statut nucléaire du pays était irréversible et non négociable, évoquant des \"mesures décisives supplémentaires pour renforcer la posture nucléaire nationale\", sans plus de détails.",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
+      "source": "France 24",
+      "date": "2026-12-22T00:39:46+00:00"
+    },
+    {
+      "title": "Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+      "description": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l'Iran en tête de l'ordre du jour.",
+      "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+      "source": "France 24",
+      "date": "2026-12-22T00:00:38+00:00"
+    },
+    {
+      "title": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+      "description": "Le Congrès américain a adopté lundi 21 décembre un projet de loi phare pour restreindre les exportations de puces informatiques, un texte auquel Pékin a promis une réponse « vigoureuse », accentuant le risque de reprise du conflit commercial entre les deux puissances. Ces puces, particulièrement les plus avancées, sont des éléments cruciaux de la c",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
+      "source": "RFI",
+      "date": "2026-12-21T23:29:05+00:00"
+    },
+    {
       "title": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
       "description": "La Finul, la Force intérimaire des Nations unies au Liban, est chargée du maintien de la paix dans la région sud du pays, frappée par la guerre entre Israël et le Hezbollah. Son mandat s’achève le 31 décembre prochain, mais les missions des soldats vont, elles, se poursuivre encore plusieurs mois dans cette partie sud du Liban où la situation est e",
       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens",
@@ -151,8 +186,8 @@
       "date": "2026-12-21T22:52:37+00:00"
     },
     {
-      "title": "L'Australie met en garde contre une deuxième vague de cyberattaques",
-      "description": "Le ministre australien de l'Intérieur, Tony Burke, a averti mardi qu'une nouvelle série de cyberattaques pourrait frapper le pays, les données volées lors de la vague actuelle pouvant servir à tromper les victimes avec des voix générées par l'IA.",
+      "title": "Criminels \"opportunistes\" : l'Australie met en garde contre une deuxième vague de cyberattaques",
+      "description": "L'Australie impute à des réseaux criminels et non pas à des acteurs étatiques la série de cyberattaques qui a frappé le pays au mois de décembre. Le gouvernement prévient qu'il faut s'attendre à une nouvelle vague.",
       "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
       "source": "France 24",
       "date": "2026-12-21T22:31:46+00:00"
@@ -177,41 +212,6 @@
       "url": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
       "date": "2026-12-21T22:09:40+00:00"
-    },
-    {
-      "title": "Le fils du maréchal Haftar prend la tête de l'armée libyenne",
-      "description": "Il est le nouveau chef militaire de l'est de la Libye. Saddam Haftar, le fils du puissant maréchal Khalifa Haftar. Il a été désigné ce lundi pour succéder à son père à la tête de l’Armée nationale libyenne. Benjamin de la fratrie, il est âgé d’environ 35 ans, et s’impose désormais comme l’un des hommes clés de l’avenir politique du pays.",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
-      "source": "France 24",
-      "date": "2026-12-21T22:04:16+00:00"
-    },
-    {
-      "title": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
-      "description": "Le mandat de l'actuel secrétaire général des Nations unies, le Portugais Antonio Guterres, s'arrête le 31 décembre.",
-      "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-21T22:03:13+00:00"
-    },
-    {
-      "title": "Une tempête de neige frappe le nord-ouest des États-Unis",
-      "description": "À Seattle, il est tombé en une seule journée l’équivalent d’une année de neige. Plus de 500 vols ont été annulés ou retardés et 470 000 foyers sont privés d’électricité dans l’État de Washington.",
-      "url": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-frappe-le-nord-ouest-des-etats-unis_8339138.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-21T22:00:02+00:00"
-    },
-    {
-      "title": "Nigeria: 27 morts dans une fusillade entre des «bandits» et une milice d'autodéfense",
-      "description": "Une fusillade entre une bande criminelle et un groupe local d'autodéfense a fait 27 morts au cours du week-end dans l'État de Zamfara, dans le nord-ouest du Nigeria, a-t-on appris ce lundi 21 décembre 2026 auprès de responsables locaux.",
-      "url": "https://www.rfi.fr/fr/afrique/20261221-nigeria-27-morts-dans-une-fusillade-entre-des-bandits-et-une-milice-d-autod%C3%A9fense",
-      "source": "RFI",
-      "date": "2026-12-21T21:51:34+00:00"
-    },
-    {
-      "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
-      "description": "Les membres du Conseil de sécurité de l'ONU se sont de nouveau réunis ce lundi 21 décembre pour trouver une solution provisoire le temps de trouver un accord sur le nom de celui ou celle qui succèdera à Antonio Guterres au poste de secrétaire général de l'ONU. Son mandat prend fin le 31 décembre prochain et face à l'impasse, l'organisation opte pou",
-      "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
-      "source": "RFI",
-      "date": "2026-12-21T21:48:04+00:00"
     }
   ]
 }
