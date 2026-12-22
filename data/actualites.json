@@ -1,19 +1,61 @@
 {
-  "updated": "2026-12-22T18:38:48.960338+00:00",
+  "updated": "2026-12-22T23:38:26.444200+00:00",
   "politique": [
     {
-      "title": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
-      "description": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne en y assurant une vigilance accrue\".",
-      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T18:33:16+00:00"
-    },
-    {
-      "title": "DIRECT. Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+      "title": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
       "description": "Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo Politique",
-      "date": "2026-12-22T18:33:16+00:00"
+      "date": "2026-12-22T23:36:15+00:00"
+    },
+    {
+      "title": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+      "description": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue\".",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T21:58:57+00:00"
+    },
+    {
+      "title": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\"",
+      "description": "Le collégien de 14 ans avait annoncé qu'il avait un entretien mardi à la présidence pour une demande de stage.",
+      "url": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T21:27:01+00:00"
+    },
+    {
+      "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+      "description": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
+      "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T21:00:16+00:00"
+    },
+    {
+      "title": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+      "description": "Invité du \"Duel\" politique d'\"Avant le 20h\" face à Olivier Becht, député apparenté EPR et candidat \"Sans étiquette\" à la présidentielle, François Kalfon est revenu sur le soutien du militant anti-narcotrafic Amine Kessaci au candidat Raphaël Glucksmann, en réaction à l'alliance entre Marine Tondelier et Jean-Luc Mélenchon.",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T20:46:08+00:00"
+    },
+    {
+      "title": "Achat de sèche-cheveux, primes, rémunérations élevées… Près de 600 000 euros d'irrégularités pointées dans le fonctionnement du centre de gestion de la fonction publique territoriale de Corse-du-Sud",
+      "description": "Dans cette affaire, deux plaintes ont été déposées alors que le directeur général des services a été écarté.",
+      "url": "https://www.franceinfo.fr/politique/achat-de-seche-cheveux-primes-remunerations-elevees-pres-de-600-000-euros-d-irregularites-pointees-dans-le-fonctionnement-du-centre-de-gestion-de-la-fonction-publique-territoriale-de-corse-du-sud_8340641.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T20:20:21+00:00"
+    },
+    {
+      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "description": "\"Ce n'est pas une augmentation, c'est une crise\", a résumé mardi le chef de l'Office anti-stupéfiants (Ofast) Dimitri Zoulas : les saisies de stupéfiants en France en 2025 \"ont surpassé les records\" de 2024 avec notamment 84 tonnes de cocaïne importées par moins de dix réseaux de narcotrafiquants.",
+      "url": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+      "source": "France 24 France",
+      "date": "2026-12-22T19:21:50+00:00"
+    },
+    {
+      "title": "C'est Benjamin... à la fac de Nanterre, pour partager un repas à 1 euro",
+      "description": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Direction la fac de Nanterre (Hauts-de-Seine) et le restaurant universitaire, avec des étudiants, pour échanger autour d'un repas à 1 euro.",
+      "url": "https://www.franceinfo.fr/france/c-est-benjamin-a-la-fac-de-nanterre-pour-partager-un-repas-a-1-euro_8340464.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-22T19:00:02+00:00"
     },
     {
       "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
@@ -63,155 +105,113 @@
       "url": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
       "source": "France 24 France",
       "date": "2026-12-22T12:45:23+00:00"
-    },
-    {
-      "title": "ÉDITO. Emmanuel Macron a-t-il fait ses adieux aux armées ?",
-      "description": "Le président de la République est au Liban où il a dîné lundi soir avec les Casques bleus français de la Finul, la Force intérimaire des Nations unies au Liban. L'occasion pour Emmanuel Macron d'esquisser son bilan à la tête des Armées.",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-a-t-il-fait-ses-adieux-aux-armees_8340005.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T12:06:54+00:00"
-    },
-    {
-      "title": "France : une multiplication des cyberattaques en fin d'année",
-      "description": "Les données personnelles de plusieurs milliers de Français ont été hackés. Des grandes enseignes ont notamment été visées. Et face à la multiplication des cyberattaques visant les banques, une responsable de la BCE a affirmé que les consommateurs européens devraient conserver une petite réserve d'argent liquide chez eux pour faire face à d'éventuel",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
-      "source": "France 24 France",
-      "date": "2026-12-22T10:10:11+00:00"
-    },
-    {
-      "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-      "description": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\".",
-      "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T09:17:24+00:00"
-    },
-    {
-      "title": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
-      "description": "Mathieu Lefèvre, porte-parole du gouvernement et ministre délégué chargé de la Transition écologique, est l'invité du \"8h30 franceinfo\", le 22 décembre 2026.",
-      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T09:00:16+00:00"
-    },
-    {
-      "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
-      "description": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant anti-narcotrafic.",
-      "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T08:42:09+00:00"
-    },
-    {
-      "title": "Projet d'attaque terroriste déjoué : \"Pas d'instrumentalisation comme a pu le faire La France insoumise\", réagit Laurent Jacobelli",
-      "description": "Le porte-parole du Rassemblement national, invité de France Inter mardi, appelle à faire de la sécurité une priorité, après le projet d'attentat terroriste visant notamment LFI et le RN.",
-      "url": "https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-22T08:28:46+00:00"
     }
   ],
   "geopolitique": [
     {
-      "title": "Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
-      "description": "Ces opérations ont lieu mardi dans les Caraïbes, à proximité de la base navale américaine de Guantanamo à Cuba, selon le commandement américain de la région.",
-      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-22T18:30:18+00:00"
-    },
-    {
-      "title": "Russie: le détournement satirique d'un site administratif, pour demander... à se faire fusiller",
-      "description": "En Russie, une version parodique du site gouvernemental dédié aux démarches administratives propose aux internautes de réserver un créneau pour se faire fusiller. Une blague pleine d'humour noir, derrière laquelle se cache aussi une critique de l'administration, partie d'un post devenu viral sur les réseaux sociaux.",
-      "url": "https://www.rfi.fr/fr/europe/20261222-russie-le-d%C3%A9tournement-satirique-d-un-site-administratif-pour-demander-%C3%A0-se-faire-fusiller",
+      "title": "En Grèce, le scandale de l’espionnage illégal fait chanceler le gouvernement de Kyriakos Mitsotakis",
+      "description": "L’affaire avait éclaté en 2022, avec la découverte de l’utilisation d’un logiciel espion pour surveiller des membres de partis d’opposition et des journalistes. Ces derniers jours, les révélations se sont enchaînées devant la justice grecque, mettant en doute la parole du Premier ministre, qui assurait que le gouvernement n’avait rien à voir avec c",
+      "url": "https://www.rfi.fr/fr/europe/20261222-en-gr%C3%A8ce-le-scandale-de-l-espionnage-ill%C3%A9gal-fait-chanceler-le-gouvernement-de-kyriakos-mitsotakis",
       "source": "RFI",
-      "date": "2026-12-22T18:26:13+00:00"
+      "date": "2026-12-22T23:18:48+00:00"
     },
     {
-      "title": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
-      "description": "La crainte d’une intervention américaine grandit à Cuba. Les États-Unis poursuivent des exercices militaires initiés le lundi 21 décembre près de Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration Trump étudie la possibilité d'une opération militaire sur l'île. Margault François, chercheuse à l'Institut français d",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire",
+      "title": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
+      "description": "Des missiles balistiques russes ont été tirés sur Kiev mardi soir, peu avant le premier de trois cessez-le-feu prévus pour les fêtes, tandis que des frappes sur Zaporijjia, dans le sud de l'Ukraine, ont fait six morts, selon les autorités. Suivez notre direct.",
+      "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+      "source": "France 24",
+      "date": "2026-12-22T23:16:15+00:00"
+    },
+    {
+      "title": "La Moldavie accueille de plus en plus de Transnistriens qui fuient la crise économique",
+      "description": "La Transnistrie est un territoire séparatiste russophone de moins de 300 000 habitants, situé dans l'est de la Moldavie. Depuis la guerre du début des années 1990, cette région échappe au contrôle du gouvernement moldave, malgré sa reconnaissance internationale comme partie intégrante du pays. L’enclave, où stationnent environ 1 500 militaires russ",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261222-en-transnistrie-la-crise-%C3%A9conomique-pousse-les-habitants-%C3%A0-travailler-en-moldavie",
       "source": "RFI",
-      "date": "2026-12-22T18:19:40+00:00"
+      "date": "2026-12-22T23:15:36+00:00"
     },
     {
-      "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
-      "description": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph Aoun.Le chef de l’État français dit vouloir engager le dialogue avec le Premier ministre israélien Gadi Eisenkot ",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
-      "source": "France 24",
-      "date": "2026-12-22T18:16:36+00:00"
-    },
-    {
-      "title": "La Namibie menacée par une nouvelle crise de l'eau",
-      "description": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
-      "source": "France 24",
-      "date": "2026-12-22T18:07:30+00:00"
-    },
-    {
-      "title": "Qu'est-ce que le \"Farm Bill\", cette loi américaine qui menace les appellations d'origine italiennes ?",
-      "description": "Parmesan, pecorino, mortadelle ou encore Nero d'Avola : plusieurs spécialités italiennes pourraient perdre une partie de leur protection commerciale à l'international. Adopté par le Sénat américain, le texte suscite de vives inquiétudes en Italie, qui redoute une concurrence à bas prix.",
-      "url": "https://www.franceinfo.fr/sante/alimentation/qu-est-ce-que-le-farm-bill-cette-loi-americaine-qui-menace-les-appellations-d-origine-italiennes_8340473.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+      "description": "Ces attaques interviennent moins de 48 heures avant que Moscou et KIev ne commencent à observer le premier de trois cessez-le-feu prévus pour les fêtes de fin d'année.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-22T17:48:02+00:00"
+      "date": "2026-12-22T22:30:43+00:00"
     },
     {
-      "title": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 19 morts et 35 blessés",
-      "description": "Depuis la reprise des hostilités au Yémen cet été, l'Arabie saoudite, qui soutient le gouvernement yéménite, bombarde régulièrement les positions des houthis.",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-22T17:38:46+00:00"
+      "title": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+      "description": "La déflagration survenue le 12 décembre dans une usine d'explosifs de Baric, en Serbie, a fait 20 morts et environ 1 800 blessés, selon un nouveau bilan du ministère de l'Intérieur mardi. Alors que selon le New York Times, des drones lancés sur ordre du renseignement militaire russe auraient provoqué l'explosion, le Kremlin rejette \"catégoriquement",
+      "url": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+      "source": "France 24",
+      "date": "2026-12-22T22:27:51+00:00"
     },
     {
-      "title": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
-      "description": "Le président Volodymyr Zelensky a indiqué mardi 22 décembre avoir discuté au téléphone avec son homologue américain Donald Trump, à la veille du premier des trois cessez-le-feu qui doivent entrer en vigueur en Ukraine, à l'occasion des fêtes de fin d'année.",
-      "url": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
+      "title": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
+      "description": "À Cuba, la crainte d’une intervention américaine grandit. Les États-Unis vont envoyer des troupes pour un exercice militaire à Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration de Donald Trump étudie une possible opération militaire sur l'île. Après des mois de pression économique et un quasi-blocus pétrolier, la",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
       "source": "RFI",
-      "date": "2026-12-22T17:31:45+00:00"
+      "date": "2026-12-22T22:26:07+00:00"
     },
     {
-      "title": "Pollution du Mapocho au Chili: «Le système politique est très permissif en matière environnementale»",
-      "description": "Pour la chercheuse Cécile Faliès, la catastrophe environnementale en cours à Santiago est le résultat de plus de 30 ans d’inaction gouvernementale.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-pollution-du-mapocho-au-chili-le-syst%C3%A8me-politique-est-tr%C3%A8s-permissif-en-mati%C3%A8re-environnementale",
-      "source": "RFI",
-      "date": "2026-12-22T17:24:09+00:00"
-    },
-    {
-      "title": "Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
-      "description": "Les présidents ukrainien et américain ont notamment abordé \"plusieurs propositions importantes pour faire avancer la diplomatie\".",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange",
+      "description": "Les deux hommes doivent notamment discuter mardi de l'Iran, à la résidence Mar-a-Lago du président américain, en Floride.",
+      "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-22T17:24:07+00:00"
+      "date": "2026-12-22T22:20:37+00:00"
     },
     {
-      "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
-      "description": "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. Qu'est-ce que le nihilisme violent ? Pour en parler, Laurence Bindner, cofondatrice d",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
-      "source": "France 24",
-      "date": "2026-12-22T17:13:58+00:00"
-    },
-    {
-      "title": "L'AFD au pouvoir en Saxe-Anhalt, un laboratoire pour l'extrême-droite ?",
-      "description": "L'extrême droite allemande, qui a décroché la semaine passée sa première région, a annoncé mardi la création immédiate en Saxe-Anhalt d'un service chargé de la \"remigration\" et d'autres mesures marquant un tournant radical dans la politique migratoire de cette région. Le parti considère sa victoire en Saxe-Anhalt comme une première étape vers sa co",
-      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261222-l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extr%C3%AAme-droite",
-      "source": "France 24",
-      "date": "2026-12-22T17:07:59+00:00"
-    },
-    {
-      "title": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
-      "description": "🇸🇳 Le FMI valide un aide de 2 milliards de dollars pour le Sénégal. Le prêt sera versé en plusieurs tranches. Un premier versement d’environ 366 millions de dollars est promis \"immédiatement\".",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
-      "source": "France 24",
-      "date": "2026-12-22T16:59:47+00:00"
-    },
-    {
-      "title": "Des frappes israéliennes font cinq morts dans la bande de Gaza",
-      "description": "Depuis l'entrée en vigueur, en octobre 2025, d'un cessez-le-feu, les frappes israéliennes ont diminué sans jamais cesser.",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-cinq-morts-dans-la-bande-de-gaza_8340470.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
+      "description": "Les responsables occidentaux cités mardi par le journal américain disent cependant ne pas savoir qui a mené cette attaque de drones pour le compte de la Russie.",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-22T16:57:36+00:00"
+      "date": "2026-12-22T22:14:15+00:00"
     },
     {
-      "title": "Des victimes de violences sexuelles demandent au pape de ne pas élever l'archevêque de Paris au rang de cardinal",
-      "description": "Le collectif des victimes du prêtre Jacques Delfosse refuse de voir l'actuel archevêque de Paris nommé cardinal par le pape. Il pointe du doigt Laurent Ulrich et sa faillite dans la gestion de l'affaire dans laquelle l'ancien prête, un des plus grands pédocriminels de l'Église en France, avait finalement été condamné pour deux viols.",
-      "url": "https://www.rfi.fr/fr/europe/20261222-des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-%C3%A9lever-l-archev%C3%AAque-de-paris-au-rang-de-cardinal",
+      "title": "\"S'ils ne payent pas, ils peuvent y rester des mois\" : des centaines de migrants découverts prisonniers sur des îles thaïlandaises",
+      "description": "En Thaïlande, un trafic d’êtres humains a été mis au jour sur des îles inhabitées du sud du pays : 240 migrants, originaires du Bangladesh et de Birmanie, étaient retenus prisonniers par des trafiquants. Deux d’entre eux ont pu s’échapper et donner l’alerte.",
+      "url": "https://www.franceinfo.fr/faits-divers/s-ils-ne-payent-pas-ils-peuvent-y-rester-des-mois-des-centaines-de-migrants-decouverts-prisonniers-sur-des-iles-thailandaises_8340722.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-22T22:05:08+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot aux États-Unis : une première visite pour le nouveau Premier ministre israélien, sur fond de duel avec Benyamin Nétanyahou",
+      "description": "C’est sans doute l’épreuve la plus importante du début de mandat du nouveau Premier ministre israélien, Gadi Eisenkot : rencontrer Donald Trump à Mar-a-Lago, en Floride. L'aide militaire américaine est en jeu, alors que Benyamin Nétanyahou fait tout pour saboter les premiers pas de son successeur.",
+      "url": "https://www.franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-22T21:33:32+00:00"
+    },
+    {
+      "title": "Serbie: le maire de Belgrade à son tour interpellé pour suspicion de corruption",
+      "description": "Au lendemain de l'interpellation de l'ancien Premier ministre, c'est au tour du maire de la capitale Belgrade, Aleksandar Sapic d'être placé en garde à vue, ce mardi 22 décembre, pendant 48h pour fraude fiscale et corruption. Ces arrestations interviennent deux mois après la victoire électorale du mouvement étudiant, qui a fait de la lutte contre l",
+      "url": "https://www.rfi.fr/fr/europe/20261222-serbie-le-maire-de-belgrade-%C3%A0-son-tour-interpell%C3%A9-pour-suspicion-de-corruption",
       "source": "RFI",
-      "date": "2026-12-22T16:56:18+00:00"
+      "date": "2026-12-22T21:14:28+00:00"
+    },
+    {
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population",
+      "description": "A l'approche de Noël, les faux messages de livraison peuvent se multiplier. Comment lutter contre ce type d'arnaques ? Les Belges sont passés à la vitesse supérieure, avec une sorte de bouclier, mis en place grâce aux signalements des utilisateurs.",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/fuites-de-donnees-en-belgique-un-bouclier-anti-phishing-alimente-par-les-signalements-des-utilisateurs-permet-de-proteger-la-population_8340689.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-22T21:14:18+00:00"
+    },
+    {
+      "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+      "description": "La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois. Si aucun secteur économique ne semble épargné, tous les acteurs ne sont pas tous aussi impréparés face à cette menace.",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "source": "France 24",
+      "date": "2026-12-22T20:14:43+00:00"
+    },
+    {
+      "title": "Loterie de Noël en Espagne : des centaines d'habitants deviennent millionnaires",
+      "description": "En Espagne, plusieurs habitants de la même ville sont devenus riches en quelques heures grâce à la loterie de Noël. Ils vont se partager plus de 800 millions d'euros. Comment vivent-ils cette grande bascule ?",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/loterie-de-noel-en-espagne-des-centaines-d-habitants-deviennent-millionnaires_8340632.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-22T20:08:25+00:00"
+    },
+    {
+      "title": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+      "description": "L'entreprise spatiale américaine SpaceX a réussi, mardi, à rattraper le deuxième étage de sa mégafusée Starship sur son site de lancement au Texas, selon une retransmission vidéo en direct. Elle réalise ainsi une double récupération historique après le retour réussi du propulseur la veille.",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "source": "France 24",
+      "date": "2026-12-22T20:07:22+00:00"
     }
   ]
 }
