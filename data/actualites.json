@@ -1,12 +1,75 @@
 {
-  "updated": "2026-12-24T12:03:36.664046+00:00",
+  "updated": "2026-12-24T19:03:28.732502+00:00",
   "politique": [
     {
-      "title": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
-      "description": "Pour le président de la République française, l'acteur disparu à l'âge de 96 ans a incarné \"une certaine idée de l'Amérique\".",
-      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D",
+      "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+      "description": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+      "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo Politique",
-      "date": "2026-12-24T11:55:40+00:00"
+      "date": "2026-12-24T18:29:28+00:00"
+    },
+    {
+      "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+      "description": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-24T17:21:45+00:00"
+    },
+    {
+      "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+      "description": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Macron. \"Tout est réuni pour que cet espoir devienne",
+      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+      "source": "France 24 France",
+      "date": "2026-12-24T17:19:51+00:00"
+    },
+    {
+      "title": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
+      "description": "À quelques heures du réveillon de Noël, la politique est un sujet qui continue de diviser les familles. Pour éviter les tensions, certains ont décidé de ne pas aborder l'élection présidentielle.",
+      "url": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-24T17:19:26+00:00"
+    },
+    {
+      "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+      "description": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+      "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
+      "source": "France 24 France",
+      "date": "2026-12-24T15:44:23+00:00"
+    },
+    {
+      "title": "Les nouveaux chiffres du complotisme en France",
+      "description": "Dans ce 119e numéro de Complorama, Tristan Mendès France et Rudy Reichstadt décryptent les enseignements du baromètre réalisé par l’Ifop pour Conspiracy Watch et la Fondation Jean-Jaurès. Ils s'interrogent sur les conséquences du complotisme à l'approche de la présidentielle. Ils proposent également quelques conseils pour préserver le dialogue et l",
+      "url": "https://www.franceinfo.fr/politique/les-nouveaux-chiffres-du-complotisme-en-france_8342966.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-24T15:00:01+00:00"
+    },
+    {
+      "title": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
+      "description": "Jean Petaux, politologue et membre du Think Tank \"Spirales Institut\" à Bordeaux, est notre invité.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+      "source": "France 24 France",
+      "date": "2026-12-24T14:32:03+00:00"
+    },
+    {
+      "title": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+      "description": "Le président français s'est entretenu par téléphone, jeudi, avec son homologue iranien, Massoud Pezeshkian. Emmanuel Macron a condamné \"des actions hostiles de l'Iran à l'encontre de la France\" qui \"doivent impérativement cesser\". Le président iranien rejette, lui, \"fermement\" les accusations françaises de cyberattaque.",
+      "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+      "source": "France 24 France",
+      "date": "2026-12-24T14:19:50+00:00"
+    },
+    {
+      "title": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+      "description": "L'élection présidentielle ⁠de 2027 en France ​a été avancée d'une semaine et se déroulera désormais les 11 et 25 avril, a annoncé mercredi l'Elysée ​après plusieurs semaines de controverses sur le calendrier initial.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
+      "source": "France 24 France",
+      "date": "2026-12-24T14:10:16+00:00"
+    },
+    {
+      "title": "\"Ce serait beaucoup mieux avec 50 000 euros de budget en plus pour la commune\" : des maires refusent la prime que leur verse l'État",
+      "description": "Les maires viennent de recevoir une prime 554 euros brut versée par l'État, pour payer certaines missions régaliennes, notamment l'état-civil. Une générosité qui ne fait pas l'unanimité parmi les élus, au point que certains ont fait le choix d'y renoncer.",
+      "url": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo Politique",
+      "date": "2026-12-24T12:05:55+00:00"
     },
     {
       "title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
@@ -42,176 +105,113 @@
       "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8314692.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo Politique",
       "date": "2026-12-24T08:02:19+00:00"
-    },
-    {
-      "title": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
-      "description": "Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des \"associations politisées\", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France Culture jeudi.",
-      "url": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-24T07:31:57+00:00"
-    },
-    {
-      "title": "De l'Argentine au Brésil, l'Amérique latine à l'heure de la rigueur budgétaire",
-      "description": "Trois ans après l'arrivée au pouvoir du président ultralibéral argentin, la réduction des dépenses publiques s'impose dans les débats économiques en Amérique latine. De l'Équateur à la Colombie, et jusqu'au Brésil de Lula, les gouvernements cherchent à assainir leurs finances publiques, avec des méthodes toutefois bien différentes.",
-      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/de-l-argentine-au-bresil-l-amerique-latine-a-l-heure-de-la-rigueur-budgetaire_8314614.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-24T07:24:51+00:00"
-    },
-    {
-      "title": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
-      "description": "Jeux des 7 familles, intelligence artificielle ou bingo politique... À l'approche de Noël, les candidats à l'élection présidentielle multiplient les initiatives pour alimenter les discussions pendant les fêtes de fin d'année. Leur objectif : faire de leurs sympathisants des relais de campagne, capables de convaincre leurs proches. Une stratégie don",
-      "url": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
-      "source": "France 24 France",
-      "date": "2026-12-24T06:38:42+00:00"
-    },
-    {
-      "title": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
-      "description": "Les dates de l'élection présidentielle 2027 vont être finalement avancées aux 11 et 25 avril. Une option choisie par le président de la République Emmanuel Macron, après avoir demandé au ministre de l'Intérieur Laurent Nunez de recevoir er les formations politiques pour discuter du calendrier de l'élection présidentielle.",
-      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-23T20:03:18+00:00"
-    },
-    {
-      "title": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
-      "description": "Les dates de l'élection présidentielle 2 027 viennent d'être avancées d'une semaine par Emmanuel Macron, ce mercredi 23 décembre. Le scrutin aura lieu les 11 et 25 avril prochains, comme le demandaient plusieurs candidats qui souhaitaient éviter un second tour au lendemain des manifestations du 1er-Mai.",
-      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-23T19:31:33+00:00"
-    },
-    {
-      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
-      "description": "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées. Cette dernière mesure prouvant que le gouvernement a cédé au Rassemblement national. Elle a",
-      "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-23T16:47:46+00:00"
-    },
-    {
-      "title": "La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation",
-      "description": "La Russie a dépensé environ 7 milliards d’euros en 2026 pour des opérations de propagande et de désinformation, selon un rapport du Centre européen d’excellence pour la lutte contre les menaces hybrides.",
-      "url": "https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo Politique",
-      "date": "2026-12-23T16:35:55+00:00"
-    },
-    {
-      "title": "Polynésie : les habitants du nord des Tuamotu confinés face à la dépression Zita",
-      "description": "\"Le vent est fort\" et \"l'eau peut venir sur l'atoll\" : les habitants de Mataiva, au nord des Tuamotu, doivent rester confinés dans la nuit de mercredi à jeudi face à la dépression tropicale forte Zita, alors que quatre îles de l'archipel sont en vigilance rouge.",
-      "url": "https://www.france24.com/fr/france/20261223-polyn%C3%A9sie-les-habitants-du-nord-des-tuamotu-confin%C3%A9s-face-%C3%A0-la-d%C3%A9pression-zita",
-      "source": "France 24 France",
-      "date": "2026-12-23T16:33:46+00:00"
-    },
-    {
-      "title": "Présidentielle en 2027 : les dates avancées par l'Élysée",
-      "description": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai. Pour en parler, Jean Garrigues, historien, était l'invité de FRANCE 24.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
-      "source": "France 24 France",
-      "date": "2026-12-23T16:24:36+00:00"
     }
   ],
   "geopolitique": [
     {
-      "title": "Le chef des droits de l'Homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
-      "description": "Ce plan vise à expulser les réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent aux Etats-Unis.",
-      "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-24T11:41:54+00:00"
-    },
-    {
-      "title": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
-      "description": "Au jeudi 24 décembre, cela fait 115 jours que notre confrère Moussa Kaka est détenu au secret au Niger. Le journaliste a été interpellé le soir du 31 août 2026 à Niamey. Il y a un peu plus de deux mois, le ministre nigérien de la Justice Alio Daouda avait affirmé que Moussa Kaka était « en vie » et détenu, qu'il aurait « commis des infractions », d",
-      "url": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9",
+      "title": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+      "description": "Le président français a échangé au téléphone avec son homologue iranien jeudi 24 décembre 2026, fustigeant des actions menées à l'encontre de la France, sans en préciser la nature exacte. Le chef d'État iranien, Massoud Pezeshkian, a rejeté ces allégations, tout en critiquant le ministre des Affaires étrangères, Jean-Noël Barrot, pour son récent dé",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france",
       "source": "RFI",
-      "date": "2026-12-24T11:41:31+00:00"
+      "date": "2026-12-24T18:56:40+00:00"
     },
     {
-      "title": "Économie française: pourquoi l'année 2026 a été si difficile",
-      "description": "Croissance en berne, flambée des prix de l'énergie, retour de l'inflation et tensions sur la dette publique : l'année 2026 aura été particulièrement éprouvante pour l'économie française. Alors que le gouvernement espérait une croissance proche de 1 %, le pays termine l'année avec une activité quasiment à l'arrêt et des finances publiques toujours p",
-      "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
+      "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+      "description": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+      "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-24T18:29:28+00:00"
+    },
+    {
+      "title": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
+      "description": "Les autorités israéliennes tentent de contenir l'escalade de violences. En marge des manifestations contre le nouveau gouvernement arrivé au pouvoir avec le soutien des partis arabes israéliens, plusieurs villes ont été le théâtre d'émeutes et d'agressions racistes. Alors qu'une nouvelle mobilisation est prévue samedi 26 décembre à Tel-Aviv, de nom",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
       "source": "RFI",
-      "date": "2026-12-24T11:38:03+00:00"
+      "date": "2026-12-24T18:29:03+00:00"
     },
     {
-      "title": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
-      "description": "Au Pérou, au moins 61 personnes sont mortes sur une route des Andes, dans le sud-est du pays, après une violente coulée de boue qui a surpris des automobilistes. Soixante autres personnes sont toujours portées disparues. Les autorités attribuent les puissantes pluies torrentielles à l'origine des évènements à El Niño, phénomène climatique particuli",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
+      "title": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+      "description": "Le bilan officiel fait pour l'instant état de 6 500 décès, avec un grand nombre de personnes disparues.",
+      "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo Monde",
+      "date": "2026-12-24T18:14:39+00:00"
+    },
+    {
+      "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+      "description": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+      "source": "France 24",
+      "date": "2026-12-24T18:08:38+00:00"
+    },
+    {
+      "title": "Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société",
+      "description": "Plusieurs candidats proposent des jeux de société, cahiers imprimés et applications en ligne pour lancer des discussion durant les fêtes. Tandis que certains y font la caricature des membres de la famille - de l'étudiante anticapitaliste à l'oncle antivax -, d'autres proposent des arguments pour briller dans les débats.",
+      "url": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
       "source": "RFI",
-      "date": "2026-12-24T11:30:37+00:00"
+      "date": "2026-12-24T18:03:52+00:00"
     },
     {
-      "title": "Peter Gabriel et l'engagement : \"La musique aide les gens à être exposés à certaines idées\"",
-      "description": "L'auteur, compositeur et interprète britannique Peter Gabriel est l'invité exceptionnel, toute cette semaine, du Monde d'Elodie, à l'occasion de la sortie de son dernier album \"O/I\". Épisode 4 : \"Biko\".",
-      "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/peter-gabriel-et-l-engagement-la-musique-aide-les-gens-a-etre-exposes-a-certaines-idees_8314611.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
+      "description": "Depuis la chute de Bachar al-Assad, la Syrie est régulièrement frappée par des explosions et des attaques contre des civils ou les forces de sécurité.",
+      "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-24T11:04:12+00:00"
+      "date": "2026-12-24T17:48:59+00:00"
     },
     {
-      "title": "Un attentat-suicide fait au moins 27 morts dans le nord-ouest du Pakistan",
-      "description": "Le ministre de l'Intérieur pakistanais a exprimé sa \"profonde tristesse\" et condamné ceux qui \"se sont comportés en barbares en faisant exploser une bombe pendant une prière funéraire\".",
-      "url": "https://www.franceinfo.fr/monde/asie/un-attentat-suicide-dans-le-nord-ouest-du-pakistan-fait-au-moins-27-morts_8342588.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "La mère Noël est-elle une icône féministe ?",
+      "description": "À l'origine cantonnée aux côtés de son mari le Père Noël, la mère Noël a vécu de nombreuses vies depuis sa création, jusqu'à s'émanciper de la tutelle de ce dernier. Alors, le personnage est-il une icône féministe ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime",
+      "source": "France 24",
+      "date": "2026-12-24T17:27:30+00:00"
+    },
+    {
+      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+      "description": "Aux États-Unis, Noël sera mouvementé cette année : une puissante tempête traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette période particulièrement chargée dans les aéroports.",
+      "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-24T10:59:21+00:00"
+      "date": "2026-12-24T17:22:24+00:00"
     },
     {
-      "title": "Montée de tensions au Bangladesh : “Soudain, il a sorti une machette”",
-      "description": "Les tensions sont vives au Bangladesh. L’ancienne Première ministre Sheikh Hasina, contrainte de fuir le pays à la suite des manifestations étudiantes contre son régime autoritaire en 2024, a annoncé son désir de rentrer au pays. Des affrontements violents impliquant ses partisans ont eu lieu, tandis que les dirigeants du mouvement de protestation ",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
+      "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+      "description": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Macron. \"Tout est réuni pour que cet espoir devienne",
+      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
       "source": "France 24",
-      "date": "2026-12-24T10:46:33+00:00"
+      "date": "2026-12-24T17:19:51+00:00"
     },
     {
-      "title": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
-      "description": "Depuis le 16 décembre, le Brésil limite la semaine de travail à 42 heures et garantit deux jours de repos, sans baisse de salaire. À Rio de Janeiro, cette réforme historique arrive en pleine fièvre des achats de Noël. Entre espoir d'une vie au-delà du travail et inquiétude des commerçants, les salariés et les patrons apprennent à vivre sans le \"six",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
-      "source": "France 24",
-      "date": "2026-12-24T10:38:14+00:00"
-    },
-    {
-      "title": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
-      "description": "Une trêve de 48 heures est entrée en vigueur mercredi 23 décembre au soir entre la Russie et l'Ukraine. Dans la région de Donetsk, où les forces russes poursuivent leur avancée, cette courte pause dans les combats pourrait permettre à des centaines de civils de fuir.",
-      "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe",
+      "title": "Surveillance aérienne, autorisation, code couleur: quand les autorités prennent très au sérieux l’arrivée du Père Noël",
+      "description": "À l'approche du réveillon de Noël, plusieurs pays et communes sortent des textes aussi officiels qu'insolites pour encadrer la tant attendue tournée de l'homme en rouge. Autorisation de survol, contrôle de sécurité du traîneau ou encore suspension de radars aériens : petit tour des réglementations les plus farfelues de cette soirée du 24 décembre.",
+      "url": "https://www.rfi.fr/fr/g%C3%A9n%C3%A9ral/20261224-surveillance-a%C3%A9rienne-autorisation-code-couleur-quand-les-autorit%C3%A9s-prennent-tr%C3%A8s-au-s%C3%A9rieux-l-arriv%C3%A9e-du-p%C3%A8re-no%C3%ABl",
       "source": "RFI",
-      "date": "2026-12-24T10:36:26+00:00"
+      "date": "2026-12-24T17:14:48+00:00"
     },
     {
-      "title": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
-      "description": "Moscou rapporte des centaines d'attaques de drones et d'artillerie après le début du cessez-le-feu, entré en vigueur mercredi soir.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-24T10:30:13+00:00"
-    },
-    {
-      "title": "\"Peut-être que ce sera plus calme que d'habitude\" : une trêve de Noël fragile en Ukraine",
-      "description": "Une fragile trêve de Noël est entrée en vigueur mercredi 23 décembre au soir. Dans la journée, des missiles russes ont fait au moins 12 morts à Zaporijia, au sud de l'Ukraine.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-24T10:18:23+00:00"
-    },
-    {
-      "title": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-      "description": "L'ONU a alerté, mercredi, sur le besoin d'une \"aide urgente\" pour 340 000 personnes en Haïti, alors que l'offensive des forces de sécurité contre les gangs est toujours en cours à Carrefour. Ces opérations ont poussé au déplacement de la population, mais des habitants sont restées bloquées dans la ville.",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
+      "title": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+      "description": "Le premier des trois cessez-le-feu ⁠de fin d'année ​négociés par les États-Unis dans le cadre de la guerre entre la Russie et l'Ukraine et la Russie semblait tenir jeudi, au lendemain de frappes ​aériennes russes qui ont fait au moins 20 morts.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
       "source": "France 24",
-      "date": "2026-12-24T10:13:28+00:00"
+      "date": "2026-12-24T16:39:50+00:00"
     },
     {
-      "title": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-      "description": "Sur un an, les prix à la consommation en Iran ont augmenté en moyenne de 80%, selon les statistiques officielles de décembre, et ils ont plus que doublé, voire triplé, pour certains produits alimentaires.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
+      "title": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
+      "description": "Le ministre des Affraires étrangères thaïlandais a déclaré mercredi 23 décembre 2026 que des citoyens thaïlandais ont été trompés pour rejoindre l'armée russe dans sa guerre en Ukraine. Sihasak Phuangketkeow a rencontré à Bangkok l’ambassadeur de Russie, pour demander l'aide de Moscou dans ses recherches pour retrouver ses ressortissants enrôlés da",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine",
+      "source": "RFI",
+      "date": "2026-12-24T16:36:33+00:00"
+    },
+    {
+      "title": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
+      "description": "En cette matinée de décembre, les Ouhorski roulent vers Lviv pour un banquet de Noël. Katia et Daria, sœurs biologiques, ont été accueillies par cette famille après la mort de leur mère. Alors que 18 000 enfants ukrainiens restent encore détenus en Russie, le gouvernement veut développer les dispositifs de familles d'accueil.",
+      "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
       "source": "France 24",
-      "date": "2026-12-24T10:04:30+00:00"
+      "date": "2026-12-24T16:34:25+00:00"
     },
     {
-      "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
-      "description": "Une trêve de 48 heures est entrée en vigueur pour Noël mercredi soir entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet acord.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
-      "source": "France 24",
-      "date": "2026-12-24T09:58:16+00:00"
-    },
-    {
-      "title": "L'Opéra national de Kiev remplace le traditionnel \"Casse-Noisette\" de Noël, jugé trop russe, par un nouveau ballet 100% ukrainien",
-      "description": "Deux représentations sont prévues les 24 et 25 décembre dans le bâtiment récemment endeuillé par une attaque de drones russes alors que les artistes répétaient cette nouvelle pièce.",
-      "url": "https://www.franceinfo.fr/culture/spectacles/danse/l-opera-national-de-kiev-remplace-le-traditionnel-casse-noisette-de-noel-juge-trop-russe-par-un-nouveau-ballet-100-ukrainien_8342555.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "Avant Noël, une trêve fragile dans la capitale ukrainienne",
+      "description": "Le cessez-le-feu entre l'Ukraine et la Russie est entré en vigueur mercredi 23 décembre au soir, offrant un répit pour préparer Noël. Cependant, cette trêve reste très fragile.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
-      "date": "2026-12-24T09:50:10+00:00"
+      "date": "2026-12-24T16:27:54+00:00"
     }
   ]
 }
