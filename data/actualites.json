@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T23:37:40.276645+00:00",
+  "updated": "2026-12-24T04:33:00.494525+00:00",
   "politique": [
     {
       "title": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
       "description": "Pour le président de la République française, l'acteur disparu à l'âge de 96 ans a incarné \"une certaine idée de l'Amérique\".",
       "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo Politique",
-      "date": "2026-12-23T23:28:00+00:00"
+      "date": "2026-12-24T04:30:43+00:00"
     },
     {
       "title": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
@@ -109,6 +109,48 @@
   ],
   "geopolitique": [
     {
+      "title": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs localités",
+      "description": "Au moins cinq personnes sont portées disparues, jeudi 24 décembre, après une explosion dans une usine chimique dans le nord de la Chine, qui a provoqué un « important incendie », a indiqué un média d’État, révisant un bilan précédent faisant état de deux morts. Plus d’un millier de riverains ont été évacués par précaution.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-une-explosion-dans-une-usine-chimique-entra%C3%AEne-l-%C3%A9vacuation-de-plusieurs-localit%C3%A9s",
+      "source": "RFI",
+      "date": "2026-12-24T03:43:05+00:00"
+    },
+    {
+      "title": "Chine: un rapport dénonce le transfert forcé de centaines de milliers d'agriculteurs tibétains",
+      "description": "En Chine, un nouveau rapport met en lumière les risques de travail forcé qu’encourent les paysans du Tibet. Après avoir révélé l’ampleur des camps d’internement des Ouïghours et de la politique chinoise de répression dans le Xinjiang, l’anthropologue allemand Adrian Zenz publie cette fois ses recherches sur un système de transfert de main-d’œuvre d",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-un-rapport-d%C3%A9nonce-le-transfert-forc%C3%A9-de-centaines-de-milliers-d-agriculteurs-tib%C3%A9tains",
+      "source": "RFI",
+      "date": "2026-12-24T03:39:56+00:00"
+    },
+    {
+      "title": "L'Irak dépêche une commission à Téhéran après de nouvelles attaques contre des pétroliers",
+      "description": "L'Irak a implicitement mis en cause l'Iran dans les attaques ayant visé ces derniers jours des pétroliers au large du pays, en annonçant mercredi 23 décembre l'envoi d'une commission à Téhéran pour « déterminer les causes et les motivations de ces attaques ». La veille, l'Iran avait promis une « douloureuse vengeance » après la mort de trois de ses",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers",
+      "source": "RFI",
+      "date": "2026-12-24T03:39:52+00:00"
+    },
+    {
+      "title": "Sénégal: l'accord avec le FMI rassure Abidjan, mais les défis économiques restent nombreux",
+      "description": "Bassirou Diomaye Faye était en visite, mercredi 23 décembre, en Côte d’Ivoire. Le président sénégalais a eu un tête-à-tête avec son homologue ivoirien, Alassane Ouattara. Au menu de leurs échanges, la situation au sein de l'Union économique et monétaire ouest-africaine (Uemoa) et de la Communauté économique des États d'Afrique de l'Ouest (Cédéao), ",
+      "url": "https://www.rfi.fr/fr/afrique/20261224-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-rassure-abidjan-mais-les-d%C3%A9fis-%C3%A9conomiques-restent-nombreux",
+      "source": "RFI",
+      "date": "2026-12-24T03:39:38+00:00"
+    },
+    {
+      "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+      "description": "Le troisième sommet de l'Alliance des États du Sahel (AES) s'est tenu mercredi 23 décembre à Ouagadougou en présence des trois chefs de junte du Mali, du Burkina Faso et du Niger. Un rendez-vous axé sur le renforcement de la coopération entre les membres, marqué par la bronca provoquée par deux projets de coopération portés par neuf pays membres de",
+      "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe",
+      "source": "RFI",
+      "date": "2026-12-24T00:24:15+00:00"
+    },
+    {
+      "title": "Cisjordanie occupée: à Taybeh, les chrétiens dans la peur d'une nouvelle attaque de colons",
+      "description": "À Taybeh, un petit village chrétien de Cisjordanie occupée, l'inquiétude de nouvelles attaques de colons plane à la veille de Noël. Début décembre, une église avait été incendiée en pleine nuit. Presque un mois plus tard, les violences n’ont pas cessé et la peur reste vive au sein de la communauté qui redoute des attaques pendant les célébrations.",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261223-cisjordanie-occup%C3%A9e-%C3%A0-taybeh-les-chr%C3%A9tiens-dans-la-peur-d-une-nouvelle-attaque-de-colons",
+      "source": "RFI",
+      "date": "2026-12-23T23:10:02+00:00"
+    },
+    {
       "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
       "description": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev. Le Kremlin menace d'une réplique \"massive et immédiate\" en cas de rupture de la trêve, tandis que Volodymyr Z",
       "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
@@ -121,6 +163,13 @@
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
       "date": "2026-12-23T22:29:15+00:00"
+    },
+    {
+      "title": "Des produits incontournables des repas de Noël menacés par le changement climatique",
+      "description": "Selon une nouvelle analyse de l’Energy and Climate Intelligence Unit, les phénomènes météorologiques extrêmes, comme la sécheresse, ont des répercussions sur la production de nombreux produits du terroir et obligent les producteurs à modifier durablement leurs procédés de fabrication ou à demander des dérogations exceptionnelles pour conserver leur",
+      "url": "https://www.rfi.fr/fr/environnement/20261223-des-produits-incontournables-des-repas-de-no%C3%ABl-menac%C3%A9s-par-le-changement-climatique",
+      "source": "RFI",
+      "date": "2026-12-23T22:21:16+00:00"
     },
     {
       "title": "Samarcande, la cité ouzbèke de la Route de la soie aux mille couleurs",
@@ -163,55 +212,6 @@
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo Monde",
       "date": "2026-12-23T21:00:02+00:00"
-    },
-    {
-      "title": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
-      "description": "Elle est censée apporter aux Ukrainiens une bouffée d’oxygène au milieu de l’enfer. Difficile de croire que la trêve de Noël aura lieu entre la Russie et l’Ukraine. Vladimir Poutine bombarde massivement et sans relâche alors qu'un cessez-le-feu doit entrer en vigueur dans moins de deux heures, mercredi 23 décembre.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-23T20:51:50+00:00"
-    },
-    {
-      "title": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
-      "description": "Les grandes puissances disposant d'un droit de véto n'arrivent pas à se mettre d'accord sur la personne qui succédera à Antonio Guterres",
-      "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-23T20:50:53+00:00"
-    },
-    {
-      "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
-      "description": "La diplomate guyanienne Catherine Pollard a été officiellement nommée secrétaire générale de l'ONU par intérim du 1er janvier au 28 février et a prêté serment mercredi 23 décembre 2026. L'Assemblée générale a confirmé le choix fait par le Conseil de sécurité, ne parvenant pas à désigner un nouveau secrétaire général permanent, de cette haute respon",
-      "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
-      "source": "RFI",
-      "date": "2026-12-23T20:38:25+00:00"
-    },
-    {
-      "title": "Onze jours après la disparition de Luka près de Strasbourg, à la sortie d'une discothèque, où en est l'enquête ?",
-      "description": "Le jeune Alsacien de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre, où il a été vu pour la dernière fois à Kehl, en Allemagne. Son père estime que les investigations ont mis trop de temps à démarrer et réclame une meilleure coordination entre les policiers français et allemands.",
-      "url": "https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-23T20:17:46+00:00"
-    },
-    {
-      "title": "TCHAD : la protection des enfants reste un défi majeur",
-      "description": "🇹🇩 Au Tchad, de nombreux enfants victimes de violences peinent à obtenir justice. Le Réseau international des femmes avocates tire la sonnette d’alarme. Après une enquête dans quatre villes, il interpelle les autorités.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-      "source": "France 24",
-      "date": "2026-12-23T19:03:36+00:00"
-    },
-    {
-      "title": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
-      "description": "L'ex-Première ministre du Bangladesh Sheikh Hasina, en exil en Inde, fera son retour samedi 26 décembre dans son pays, où elle a été condamnée à mort par contumace, a annoncé mercredi 23 décembre à l'AFP un de ses conseillers.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
-      "source": "RFI",
-      "date": "2026-12-23T19:02:21+00:00"
-    },
-    {
-      "title": "Le stade, espace de lutte féministe en Iran",
-      "description": "🇮🇷En Iran, la présence des femmes dans les stades est très récente : elle date de 2019, après la mort de la \"Blue Girl\", une supportrice iranienne condamnée pour avoir voulu assister à un match de football⚽. Aujourd'hui, les femmes ont accès à la tribune, sous contrôle de la police des mœurs.",
-      "url": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo Monde",
-      "date": "2026-12-23T19:00:02+00:00"
     }
   ]
 }
